@@ -301,7 +301,7 @@ Una actualización se trata como un borrado seguido de una inserción. Con i<sub
 | Π<sub>A</sub>(r) | Sumar 1 al **contador** del valor | Restar 1; si llega a 0, quitarlo |
 | `count` | +1 al grupo | −1; si llega a 0, quitar el grupo |
 | `sum` | Sumar | Restar; hace falta también el contador |
-| `avg` | Guardar suma y contador, y dividir | Igual |
+| `avg` | No basta con la media antigua: guardar suma y contador, y dividir | Igual |
 | `min`, `max` | Fácil | **Caro**: si se borra el mínimo, hay que buscar otro |
 | r ∩ s | Añadir si está en s | Quitar si estaba |
 

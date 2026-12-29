@@ -60,7 +60,7 @@ for t in range(1, 9):
     filas += f"<tr><td>Tema {t}. {nombres[f'Tema {t}']}</td>" + ''.join(f'<td>{x}</td>' for x in c) + f'<td><b>{sum(c)}</b></td></tr>'
 dudas = sum('duda' in p for p in preg.values())
 pags.insert(0, f"""<article id="examenes" data-t="Exámenes"><h1>Exámenes</h1><div id="ex-info">
-<p>Banco de {len(preg)} preguntas de los exámenes de 2025 y 2026. Cada acierto suma 0,5, cada fallo resta 0,2 y en blanco no resta.</p>
+<p>Banco de {len(preg)} preguntas de los exámenes de 2020 y de 2022 a 2026. Cada acierto suma 0,5, cada fallo resta 0,2 y en blanco no resta.</p>
 <blockquote><p><b>Las respuestas no son oficiales.</b> Los exámenes no traen soluciones: las ha resuelto Claude con los apuntes y el libro. Hay {dudas} marcadas como discutibles; ante la duda, pregunta al equipo docente.</p></blockquote></div>
 <div id="ex"></div>
 <details><summary>Qué cae en cada examen</summary><div class="tabla"><table><tr><th>Preguntas por tema</th>{cab_t}<th>Total</th></tr>{filas}</table></div>

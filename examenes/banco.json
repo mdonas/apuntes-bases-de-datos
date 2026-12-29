@@ -1,6 +1,81 @@
 {
  "examenes": [
   {
+   "nombre": "2026 · 1A y 1B",
+   "preguntas": [
+    "bnl-2",
+    "estim-2",
+    "tam3-claves",
+    "conjuncion",
+    "disyuncion",
+    "acid-nodos",
+    "recup-2",
+    "conf-2",
+    "instantaneas",
+    "vista-2",
+    "gan-2",
+    "hits",
+    "2pc",
+    "grafo-espera",
+    "3pc-2",
+    "ldap",
+    "clave-valor",
+    "sharding",
+    "cap-ap",
+    "grado2-2"
+   ]
+  },
+  {
+   "nombre": "2026 · 2C y 2D",
+   "preguntas": [
+    "bnl-3",
+    "mezcla-1",
+    "pasos-orden",
+    "proyeccion",
+    "tres-indices",
+    "acid-durabilidad",
+    "acid-atomicidad",
+    "recup-3",
+    "conf-3",
+    "granularidad-2",
+    "pagerank-1",
+    "tfidf-doc-1",
+    "replica-1",
+    "replica-2",
+    "frag-h",
+    "mayoria",
+    "cap-ca",
+    "grafos",
+    "columnas",
+    "cap-cp"
+   ]
+  },
+  {
+   "nombre": "2026 · Septiembre",
+   "preguntas": [
+    "bnl-4",
+    "mezcla-2",
+    "hash-2",
+    "estim-reunion",
+    "estim-falsa",
+    "acid-lectura-sucia-2",
+    "recup-4",
+    "recup-5",
+    "conf-4",
+    "vista-4",
+    "2pl-estricto",
+    "validacion",
+    "multiversion",
+    "gan-2",
+    "pagerank-2",
+    "tfidf-doc-2",
+    "replica-3",
+    "2pc-objetivo",
+    "cap-ca",
+    "grafos"
+   ]
+  },
+  {
    "nombre": "2025 · 1A y 1B",
    "preguntas": [
     "bnl-1",
@@ -76,78 +151,270 @@
    ]
   },
   {
-   "nombre": "2026 · 1A y 1B",
+   "nombre": "2024 · 1A y 1B",
    "preguntas": [
-    "bnl-2",
-    "estim-2",
-    "tam3-claves",
-    "conjuncion",
-    "disyuncion",
-    "acid-nodos",
-    "recup-2",
-    "conf-2",
-    "instantaneas",
-    "vista-2",
-    "gan-2",
-    "hits",
-    "2pc",
-    "grafo-espera",
-    "3pc-2",
-    "ldap",
-    "clave-valor",
-    "sharding",
-    "cap-ap",
-    "grado2-2"
+    "bnl-22a",
+    "mezcla-22a",
+    "pasos-22a",
+    "estim-reunion",
+    "vistas-2",
+    "estim-falsa",
+    "acid-doble-1",
+    "acid-doble-2",
+    "recup-22a",
+    "gran-escribir",
+    "instantaneas-3",
+    "ampl-figura",
+    "gan-3",
+    "precision",
+    "tfidf-24",
+    "cap-cp",
+    "grado2-24",
+    "replica-3",
+    "frag-h",
+    "columnas"
    ]
   },
   {
-   "nombre": "2026 · 2C y 2D",
+   "nombre": "2024 · 2C y 2D",
    "preguntas": [
-    "bnl-3",
-    "mezcla-1",
-    "pasos-orden",
+    "hash-22a",
+    "bn-22a",
+    "bni-22a",
     "proyeccion",
+    "tam3-claves",
     "tres-indices",
     "acid-durabilidad",
+    "recup-23b",
+    "conf-22a",
+    "matriz-1",
+    "marcas-inanicion",
+    "gran-implicito",
+    "multiversion-3",
+    "gan-2",
+    "ampl-figura",
+    "tf-2",
+    "idf-2",
+    "tfidf-doc-2",
+    "replica-4",
+    "grafos"
+   ]
+  },
+  {
+   "nombre": "2024 · Septiembre A y B",
+   "preguntas": [
+    "mezcla-24s",
+    "hash-24s",
+    "bn-24s",
+    "bni-24s",
+    "conjuncion",
+    "disyuncion",
+    "acid-lectura-sucia",
+    "recup-24s",
+    "vista-24s",
+    "conf-24s",
+    "estados",
+    "grado2-1",
+    "arq-pocos",
+    "arq-disco",
+    "ampl-falsa",
+    "spam",
+    "precision",
+    "tf-24",
+    "idf-24",
+    "columnas"
+   ]
+  },
+  {
+   "nombre": "2023 · 1A y 1B",
+   "preguntas": [
+    "bnl-23a",
+    "mezcla-23a",
+    "estim-reunion-2",
+    "estim-falsa",
+    "proyeccion-2",
+    "tam3-claves-2",
+    "acid-lectura-sucia-2",
     "acid-atomicidad",
-    "recup-3",
-    "conf-3",
-    "granularidad-2",
-    "pagerank-1",
+    "recup-23a",
+    "conf-22a",
+    "gran-mal",
+    "instantaneas-2",
+    "multiversion-2",
+    "gan-2",
+    "tfidf-23",
     "tfidf-doc-1",
-    "replica-1",
-    "replica-2",
     "frag-h",
     "mayoria",
     "cap-ca",
+    "columnas"
+   ]
+  },
+  {
+   "nombre": "2023 · 2C y 2D",
+   "preguntas": [
+    "pasos-23b",
+    "hash-23b",
+    "bn-23b",
+    "bni-23b",
+    "vistas-3",
+    "tres-indices",
+    "recup-23b",
+    "conf-22a",
+    "matriz-1",
+    "marcas-inanicion",
+    "gran-implicito",
+    "replica-4",
+    "grado2-23",
+    "ampl-figura",
+    "gan-3",
+    "pagerank-1",
+    "replica-3",
+    "quorum-peso",
     "grafos",
-    "columnas",
     "cap-cp"
    ]
   },
   {
-   "nombre": "2026 · Septiembre",
+   "nombre": "2023 · Septiembre A y B",
    "preguntas": [
-    "bnl-4",
-    "mezcla-2",
-    "hash-2",
-    "estim-reunion",
+    "mezcla-23s",
+    "hash-23s",
+    "bn-23s",
+    "bni-23s",
+    "vistas-2",
     "estim-falsa",
+    "tres-indices",
     "acid-lectura-sucia-2",
-    "recup-4",
-    "recup-5",
-    "conf-4",
-    "vista-4",
-    "2pl-estricto",
-    "validacion",
-    "multiversion",
+    "acid-atomicidad",
+    "conf-22a",
+    "matriz-1",
+    "marcas-inanicion",
+    "gran-implicito",
+    "ampl-figura",
+    "gan-3",
+    "pagerank-1",
+    "tfidf-doc-1",
+    "mayoria",
+    "quorum-peso",
+    "cap-cp"
+   ]
+  },
+  {
+   "nombre": "2022 · 1.ª semana",
+   "preguntas": [
+    "bni-22a",
+    "bn-22a",
+    "mezcla-22a",
+    "tres-indices",
+    "estim-reunion",
+    "proyeccion",
+    "conf-22a",
+    "acid-atomicidad",
+    "recup-22a",
+    "gran-escribir",
+    "matriz-1",
+    "gran-implicito",
     "gan-2",
-    "pagerank-2",
+    "ampl-figura",
+    "tfidf-22",
+    "replica-4",
+    "quorum-peso",
+    "columnas",
+    "grafos",
+    "cap-ca"
+   ]
+  },
+  {
+   "nombre": "2022 · 2.ª semana",
+   "preguntas": [
+    "mezcla-22b",
+    "bn-22b",
+    "hash-22b",
+    "indice-vista-2",
+    "conjuncion-2",
+    "recup-22b",
+    "vista-22b",
+    "instantaneas",
+    "marcas-2",
+    "matriz-2",
+    "ampl-figura",
+    "gan-3",
+    "pagerank-1",
+    "idf-22",
+    "caminos",
+    "frag-v",
+    "2pc-2",
+    "3pc-k",
+    "sharding",
+    "clave-valor"
+   ]
+  },
+  {
+   "nombre": "2022 · Septiembre A y B",
+   "preguntas": [
+    "bnl-22s",
+    "mezcla-22s",
+    "pasos-22s",
+    "conjuncion",
+    "disyuncion-2",
+    "indice-vista-2",
+    "acid-banco",
+    "recup-22s",
+    "conf-22s",
+    "vista-22s",
+    "grado2-22",
+    "matriz-3",
+    "gran-leer",
+    "gran-todo",
+    "gan-3",
+    "caminos",
     "tfidf-doc-2",
-    "replica-3",
-    "2pc-objetivo",
-    "cap-ca",
-    "grafos"
+    "3pc-k",
+    "clave-valor",
+    "frag-v"
+   ]
+  },
+  {
+   "nombre": "2020 · 1A y 1B",
+   "preguntas": [
+    "bnl-20a",
+    "mezcla-20a",
+    "pasos-20a",
+    "hash-20a",
+    "estim-3",
+    "vistas-1",
+    "acid-def-aislamiento",
+    "no-comprometida",
+    "conf-20a",
+    "vista-20a",
+    "marcas-leer",
+    "marcas-escribir",
+    "ampl-figura",
+    "red-lan",
+    "pagerank-1",
+    "tfidf-doc-1"
+   ]
+  },
+  {
+   "nombre": "2020 · 2C y 2D",
+   "preguntas": [
+    "bni-20b",
+    "hash-20b",
+    "bn-20b",
+    "directorios",
+    "indice-vista-1",
+    "histogramas",
+    "acid-def-durabilidad",
+    "acid-def-atomicidad",
+    "recup-20b",
+    "recup-20b-r",
+    "recup-20b-c",
+    "ampl-ejes",
+    "gran-todo",
+    "gran-archivo",
+    "arq-muchos",
+    "relevancia-pesos"
    ]
   }
  ],
@@ -1406,6 +1673,1441 @@
    ],
    "correcta": 2,
    "explicacion": "La agregación agrupa por A y da una tupla por grupo: su tamaño es <b>V(A, r)</b>. Sería 1 si no se agrupara por ningún atributo."
+  },
+  "bnl-20a": {
+   "tema": 1,
+   "apunte": "Bucle anidado por bloques",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado por bloques.",
+   "opciones": [
+    "Usando r1 como la relación externa, ⌈2000/(M−2)⌉ · 7500 + 2000 accesos a disco.",
+    "Usando r1 como la relación externa, ⌈7500/(M−2)⌉ · 7500 + 2000 accesos a disco.",
+    "Usando r2 como la relación externa, ⌈2000/(M−2)⌉ · 7500 + 2000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "b<sub>r1</sub> = 7500 y b<sub>r2</sub> = 2000. La fórmula es ⌈b<sub>externa</sub>/(M−2)⌉ · b<sub>interna</sub> + b<sub>externa</sub>. Con r2 externa: ⌈2000/(M−2)⌉ · 7500 + 2000. Con r1 externa sería ⌈7500/(M−2)⌉ · 2000 + 7500.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 30000 tuplas, r2 tiene 10000 tuplas, y en cada bloque caben como máximo 4 tuplas de r1 o 5 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bnl-22s": {
+   "tema": 1,
+   "apunte": "Bucle anidado por bloques",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado por bloques.",
+   "opciones": [
+    "Usando r1 como la relación externa, ⌈2333/(M−2)⌉ · 540 + 2333 accesos a disco.",
+    "Usando r1 como la relación externa, ⌈540/(M−2)⌉ · 540 + 2333 accesos a disco.",
+    "Usando r2 como la relación externa, ⌈2333/(M−2)⌉ · 540 + 2333 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "b<sub>r1</sub> = 540 y b<sub>r2</sub> = 2333. La fórmula es ⌈b<sub>externa</sub>/(M−2)⌉ · b<sub>interna</sub> + b<sub>externa</sub>. Con r2 externa: ⌈2333/(M−2)⌉ · 540 + 2333. Con r1 externa sería ⌈540/(M−2)⌉ · 2333 + 540.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 27000 tuplas, r2 tiene 699900 tuplas, y en cada bloque caben como máximo 50 tuplas de r1 o 300 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bnl-23a": {
+   "tema": 1,
+   "apunte": "Bucle anidado por bloques",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado por bloques.",
+   "opciones": [
+    "Usando r1 como la relación externa, ⌈100/(M−2)⌉ · 1000 + 100 accesos a disco.",
+    "Usando r2 como la relación externa, ⌈100/(M−2)⌉ · 1000 + 100 accesos a disco.",
+    "Usando r1 como la relación externa, ⌈100/(M−2)⌉ · 1000 + 100 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "b<sub>r1</sub> = 1000 y b<sub>r2</sub> = 100. La fórmula es ⌈b<sub>externa</sub>/(M−2)⌉ · b<sub>interna</sub> + b<sub>externa</sub>. Con r2 externa: ⌈100/(M−2)⌉ · 1000 + 100. Con r1 externa sería ⌈1000/(M−2)⌉ · 100 + 1000.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 16000 tuplas, r2 tiene 36000 tuplas, y en cada bloque caben como máximo 16 tuplas de r1 o 360 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bnl-22a": {
+   "tema": 1,
+   "apunte": "Bucle anidado por bloques",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado por bloques.",
+   "opciones": [
+    "Usando r1 como la relación externa, ⌈250/(M−2)⌉ · 500 + 250 accesos a disco.",
+    "Usando r1 como la relación externa, ⌈250/(M−2)⌉ · 500 + 250 accesos a disco.",
+    "Usando r2 como la relación externa, ⌈250/(M−2)⌉ · 500 + 250 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "b<sub>r1</sub> = 500 y b<sub>r2</sub> = 250. La fórmula es ⌈b<sub>externa</sub>/(M−2)⌉ · b<sub>interna</sub> + b<sub>externa</sub>. Con r2 externa: ⌈250/(M−2)⌉ · 500 + 250. Con r1 externa sería ⌈500/(M−2)⌉ · 250 + 500.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-20a": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 7500(2⌈log<sub>M−1</sub>(7500/M)⌉ + 2) + 2000 accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 7500(2⌈log<sub>M−1</sub>(7500/M)⌉ + 2) + 9500 accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 7500(2⌈log<sub>M−1</sub>(7500/M)⌉ + 2) accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 2000 + 7500 = <b>9500</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 30000 tuplas, r2 tiene 10000 tuplas, y en cada bloque caben como máximo 4 tuplas de r1 o 5 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-22a": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 250 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 750 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 250 + 500 = <b>750</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-22b": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 330(2⌈log<sub>M−1</sub>(330/M)⌉ + 2) + 580 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 330(2⌈log<sub>M−1</sub>(330/M)⌉ + 2) + 250 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 330(2⌈log<sub>M−1</sub>(330/M)⌉ + 2) accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 250 + 330 = <b>580</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 65000 tuplas, y en cada bloque caben como máximo 100 tuplas de r1 o 260 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-23a": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "100(2⌈log<sub>M−1</sub>(100/M)⌉ + 2) + 1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 100 accesos a disco.",
+    "100(2⌈log<sub>M−1</sub>(100/M)⌉ + 2) + 1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) accesos a disco.",
+    "100(2⌈log<sub>M−1</sub>(100/M)⌉ + 2) + 1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 1100 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 100 + 1000 = <b>1100</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 16000 tuplas, r2 tiene 36000 tuplas, y en cada bloque caben como máximo 16 tuplas de r1 o 360 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-23s": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "700(2⌈log<sub>M−1</sub>(700/M)⌉ + 2) + 225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) + 700 accesos a disco.",
+    "700(2⌈log<sub>M−1</sub>(700/M)⌉ + 2) + 225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) + 925 accesos a disco.",
+    "700(2⌈log<sub>M−1</sub>(700/M)⌉ + 2) + 225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 700 + 225 = <b>925</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 18000 tuplas, r2 tiene 21000 tuplas, y en cada bloque caben como máximo 80 tuplas de r1 o 30 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-24s": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 3300(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) + 2000 accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 3300(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 3300(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) + 5300 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "Ordenar y escribir el resultado cuesta b(2⌈log<sub>M−1</sub>(b/M)⌉ + 2) por relación. Después, la mezcla lee cada relación una vez: 2000 + 3300 = <b>5300</b> accesos más.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 16000 tuplas, y en cada bloque caben como máximo 10 tuplas de r1 o 8 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "mezcla-22s": {
+   "tema": 1,
+   "apunte": "Reunión por mezcla",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por mezcla (asumimos que las relaciones no se encuentran inicialmente ordenadas en los atributos de la reunión, que es necesario escribir las relaciones después de haberlas ordenado, y que todas las tuplas con el mismo valor en los atributos de la reunión caben en memoria).",
+   "opciones": [
+    "250(2⌈log<sub>M−1</sub>(2333/M)⌉ + 2) + 540(2⌈log<sub>M−1</sub>(540/M)⌉ + 2) + 2333 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(2333/M)⌉ + 2) + 540(2⌈log<sub>M−1</sub>(540/M)⌉ + 2) + 2873 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(2333/M)⌉ + 2) + 540(2⌈log<sub>M−1</sub>(540/M)⌉ + 2) accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "b<sub>r1</sub> = 540 y b<sub>r2</sub> = 2333. El coste es <b>2333</b>(2⌈log<sub>M−1</sub>(2333/M)⌉ + 2) + 540(2⌈log<sub>M−1</sub>(540/M)⌉ + 2) + 2873. Las tres opciones multiplican el primer término por 250 en vez de por 2333.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 27000 tuplas, r2 tiene 699900 tuplas, y en cada bloque caben como máximo 50 tuplas de r1 o 300 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones.",
+   "duda": "El 250 parece una errata del examen. Sin ella, la correcta sería b, porque 2333 + 540 = 2873, y es probable que fuera la respuesta prevista. Tal como está escrita, ninguna fórmula es correcta. En el examen, explícalo en hoja aparte."
+  },
+  "hash-20a": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "28500 accesos a disco.",
+    "9500 accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 7500(2⌈log<sub>M−1</sub>(7500/M)⌉ + 2) + 2000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (7500 + 2000) = <b>28500</b>: leer y escribir al dividir, y volver a leer al reunir. La opción c tiene la forma de la mezcla con ordenación.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 30000 tuplas, r2 tiene 10000 tuplas, y en cada bloque caben como máximo 4 tuplas de r1 o 5 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-20b": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "1000(t<sub>T</sub> + t<sub>S</sub>) + 98000 · c, donde t<sub>T</sub> y t<sub>S</sub> son los tiempos de transferencia y de búsqueda, y c es el coste de una única selección en r2 utilizando la condición de la reunión.",
+    "6000 accesos a disco.",
+    "1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 2000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (1000 + 1000) = <b>6000</b>: leer y escribir al dividir, y volver a leer al reunir. La opción a es la del bucle anidado indexado.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 98000 tuplas, r2 tiene 44000 tuplas, y en cada bloque caben como máximo 98 tuplas de r1 o 44 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-22b": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "1875 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 1375(2⌈log<sub>M−1</sub>(330/M)⌉ + 2) + 580 accesos a disco.",
+    "1740 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (330 + 250) = <b>1740</b>: leer y escribir al dividir, y volver a leer al reunir.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 65000 tuplas, y en cada bloque caben como máximo 100 tuplas de r1 o 260 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-23b": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "3450 accesos a disco.",
+    "1150 accesos a disco.",
+    "50(2⌈log<sub>M−1</sub>(50/M)⌉ + 2) + 1100(2⌈log<sub>M−1</sub>(50/M)⌉ + 2) + 50 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (1100 + 50) = <b>3450</b>: leer y escribir al dividir, y volver a leer al reunir. La opción c tiene la forma de la mezcla con ordenación.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 44000 tuplas, r2 tiene 17500 tuplas, y en cada bloque caben como máximo 40 tuplas de r1 o 350 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-23s": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "2520 accesos a disco.",
+    "2775 accesos a disco.",
+    "700(2⌈log<sub>M−1</sub>(700/M)⌉ + 2) + 225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) + 700 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (225 + 700) = <b>2775</b>: leer y escribir al dividir, y volver a leer al reunir. La opción c tiene la forma de la mezcla con ordenación.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 18000 tuplas, r2 tiene 21000 tuplas, y en cada bloque caben como máximo 80 tuplas de r1 o 30 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-22a": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "2520 accesos a disco.",
+    "2250 accesos a disco.",
+    "250(2⌈log<sub>M−1</sub>(250/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 250 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (500 + 250) = <b>2250</b>: leer y escribir al dividir, y volver a leer al reunir. La opción c tiene la forma de la mezcla con ordenación.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "hash-24s": {
+   "tema": 1,
+   "apunte": "Reunión por asociación",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión por asociación (asumimos que no hay desbordamiento de la tabla de asociación, que r1 es la relación de construcción y r2 la relación de prueba, y que M &gt; 1000/M).",
+   "opciones": [
+    "5300 accesos a disco.",
+    "15900 accesos a disco.",
+    "2000(2⌈log<sub>M−1</sub>(2000/M)⌉ + 2) + 3300(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) + 2000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "Sin división recursiva, el coste es 3(b<sub>r1</sub> + b<sub>r2</sub>) = 3 · (3300 + 2000) = <b>15900</b>: leer y escribir al dividir, y volver a leer al reunir. La opción c tiene la forma de la mezcla con ordenación.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 16000 tuplas, y en cada bloque caben como máximo 10 tuplas de r1 o 8 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-20b": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r1 como la relación externa, 55663200 accesos a disco.",
+    "Usando r2 como la relación externa, 88044320 accesos a disco.",
+    "Usando r1 como la relación externa, 98001000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 98000 · 1000 + 1000 = <b>98 001 000</b>. Con r2 externa: 44000 · 1000 + 1000 = <b>44 001 000</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 98000 tuplas, r2 tiene 44000 tuplas, y en cada bloque caben como máximo 98 tuplas de r1 o 44 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-22a": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r1 como la relación externa, 2099107 accesos a disco.",
+    "Usando r1 como la relación externa, 3250500 accesos a disco.",
+    "Usando r2 como la relación externa, 4723451 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 13000 · 250 + 500 = <b>3 250 500</b>. Con r2 externa: 58000 · 500 + 250 = <b>29 000 250</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-22b": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r2 como la relación externa, 21450250 accesos a disco.",
+    "Usando r2 como la relación externa, 25542185 accesos a disco.",
+    "Usando r1 como la relación externa, 26733870 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 33000 · 250 + 330 = <b>8 250 330</b>. Con r2 externa: 65000 · 330 + 250 = <b>21 450 250</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 65000 tuplas, y en cada bloque caben como máximo 100 tuplas de r1 o 260 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-23b": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r1 como la relación externa, 2201100 accesos a disco.",
+    "Usando r1 como la relación externa, 2099107 accesos a disco.",
+    "Usando r2 como la relación externa, 3341864 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 44000 · 50 + 1100 = <b>2 201 100</b>. Con r2 externa: 17500 · 1100 + 50 = <b>19 250 050</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 44000 tuplas, r2 tiene 17500 tuplas, y en cada bloque caben como máximo 40 tuplas de r1 o 350 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-23s": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r1 como la relación externa, 2099107 accesos a disco.",
+    "Usando r2 como la relación externa, 4723451 accesos a disco.",
+    "Usando r1 como la relación externa, 12600225 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 18000 · 700 + 225 = <b>12 600 225</b>. Con r2 externa: 21000 · 225 + 700 = <b>4 725 700</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 18000 tuplas, r2 tiene 21000 tuplas, y en cada bloque caben como máximo 80 tuplas de r1 o 30 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bn-24s": {
+   "tema": 1,
+   "apunte": "Bucle anidado",
+   "enunciado": "En las condiciones del enunciado 1, señale el coste de realizar la reunión r1 ⋈ r2 utilizando reunión de bucle anidado.",
+   "opciones": [
+    "Usando r1 como la relación externa, 75983200 accesos a disco.",
+    "Usando r2 como la relación externa, 54334200 accesos a disco.",
+    "Usando r1 como la relación externa, 49981240 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "La fórmula es n<sub>externa</sub> · b<sub>interna</sub> + b<sub>externa</sub>. Con r1 externa: 33000 · 2000 + 3300 = <b>66 003 300</b>. Con r2 externa: 16000 · 3300 + 2000 = <b>52 802 000</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 16000 tuplas, y en cada bloque caben como máximo 10 tuplas de r1 o 8 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bni-20b": {
+   "tema": 1,
+   "apunte": "Bucle anidado indexado",
+   "enunciado": "En las condiciones del enunciado 1, calcule el coste temporal de realizar r1 ⋈ r2 mediante la reunión por bucle anidado indexada (r2 tiene un índice).",
+   "opciones": [
+    "6000.",
+    "1000(t<sub>T</sub> + t<sub>S</sub>) + 98000 · c, donde t<sub>T</sub> y t<sub>S</sub> son los tiempos de transferencia y de búsqueda, y c es el coste de una única selección en r2 utilizando la condición de la reunión.",
+    "1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 1000(2⌈log<sub>M−1</sub>(1000/M)⌉ + 2) + 2000 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "El coste es b<sub>r</sub>(t<sub>T</sub> + t<sub>S</sub>) + n<sub>r</sub> · c, donde c es el coste de una selección en r2 con la condición de la reunión. Como r2 tiene el índice, r1 es la externa: <b>1000(t<sub>T</sub> + t<sub>S</sub>) + 98000 · c</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 98000 tuplas, r2 tiene 44000 tuplas, y en cada bloque caben como máximo 98 tuplas de r1 o 44 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bni-22a": {
+   "tema": 1,
+   "apunte": "Bucle anidado indexado",
+   "enunciado": "En las condiciones del enunciado 1, calcule el coste temporal de realizar r1 ⋈ r2 mediante la reunión por bucle anidado indexada (r2 tiene un índice).",
+   "opciones": [
+    "250(t<sub>T</sub> + t<sub>S</sub>) + 13000 · c.",
+    "2520.",
+    "500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 250 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "El coste es b<sub>r</sub>(t<sub>T</sub> + t<sub>S</sub>) + n<sub>r</sub> · c, donde c es el coste de una selección en r2 con la condición de la reunión. Como r2 tiene el índice, r1 es la externa: <b>500(t<sub>T</sub> + t<sub>S</sub>) + 13000 · c</b>. La opción a usa los 250 bloques de r2 en vez de los 500 de r1.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bni-23b": {
+   "tema": 1,
+   "apunte": "Bucle anidado indexado",
+   "enunciado": "En las condiciones del enunciado 1, calcule el coste temporal de realizar r1 ⋈ r2 mediante la reunión por bucle anidado indexada (r2 tiene un índice).",
+   "opciones": [
+    "2520.",
+    "500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 500(2⌈log<sub>M−1</sub>(500/M)⌉ + 2) + 250 accesos a disco.",
+    "1100(t<sub>T</sub> + t<sub>S</sub>) + 44000 · c.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "El coste es b<sub>r</sub>(t<sub>T</sub> + t<sub>S</sub>) + n<sub>r</sub> · c, donde c es el coste de una selección en r2 con la condición de la reunión. Como r2 tiene el índice, r1 es la externa: <b>1100(t<sub>T</sub> + t<sub>S</sub>) + 44000 · c</b>.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 44000 tuplas, r2 tiene 17500 tuplas, y en cada bloque caben como máximo 40 tuplas de r1 o 350 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bni-23s": {
+   "tema": 1,
+   "apunte": "Bucle anidado indexado",
+   "enunciado": "En las condiciones del enunciado 1, calcule el coste temporal de realizar r1 ⋈ r2 mediante la reunión por bucle anidado indexada (r2 tiene un índice).",
+   "opciones": [
+    "2520.",
+    "700(t<sub>T</sub> + t<sub>S</sub>) + 18000 · c.",
+    "225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) + 225(2⌈log<sub>M−1</sub>(225/M)⌉ + 2) + 700 accesos a disco.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "El coste es b<sub>r</sub>(t<sub>T</sub> + t<sub>S</sub>) + n<sub>r</sub> · c, donde c es el coste de una selección en r2 con la condición de la reunión. Como r2 tiene el índice, r1 es la externa: <b>225(t<sub>T</sub> + t<sub>S</sub>) + 18000 · c</b>. La opción b usa los 700 bloques de r2 en vez de los 225 de r1.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 18000 tuplas, r2 tiene 21000 tuplas, y en cada bloque caben como máximo 80 tuplas de r1 o 30 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "bni-24s": {
+   "tema": 1,
+   "apunte": "Bucle anidado indexado",
+   "enunciado": "En las condiciones del enunciado 1, calcule el coste temporal de realizar r1 ⋈ r2 mediante la reunión por bucle anidado indexada (r2 tiene un índice).",
+   "opciones": [
+    "53000.",
+    "3300(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) + 3000(2⌈log<sub>M−1</sub>(3300/M)⌉ + 2) + 2000 accesos a disco.",
+    "1000(t<sub>T</sub> + t<sub>S</sub>) + 3300 · c, donde t<sub>T</sub> y t<sub>S</sub> son los tiempos de transferencia y de búsqueda, y c es el coste de una única selección en r2 utilizando la condición de la reunión.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "El coste es b<sub>r</sub>(t<sub>T</sub> + t<sub>S</sub>) + n<sub>r</sub> · c, donde c es el coste de una selección en r2 con la condición de la reunión. Como r2 tiene el índice, r1 es la externa: <b>3300(t<sub>T</sub> + t<sub>S</sub>) + 33000 · c</b>. La opción c confunde los bloques y las tuplas.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 16000 tuplas, y en cada bloque caben como máximo 10 tuplas de r1 o 8 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "pasos-20a": {
+   "tema": 1,
+   "apunte": "12.4 Ordenación",
+   "enunciado": "En las condiciones del enunciado 1, si las relaciones no están ordenadas, y el tamaño de memoria M en el peor caso es de 3 bloques, de los que se asigna un bloque de memoria intermedia para cada relación de entrada (es decir, b<sub>b</sub> vale 1), ¿cuántos pasos son necesarios para ordenar la relación r1? Nota: realiza los cálculos con 2 decimales.",
+   "opciones": [
+    "7.",
+    "11.",
+    "9.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "r1 ocupa 7500 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(7500/3)⌉ = ⌈11,29⌉ = <b>12</b>. Siempre se redondea hacia arriba.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 30000 tuplas, r2 tiene 10000 tuplas, y en cada bloque caben como máximo 4 tuplas de r1 o 5 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "pasos-22s": {
+   "tema": 1,
+   "apunte": "12.4 Ordenación",
+   "enunciado": "En las condiciones del enunciado 1, si las relaciones no están ordenadas, y el tamaño de memoria M en el peor caso es de 3 bloques, de los que se asigna un bloque de memoria intermedia para cada relación de entrada (es decir, b<sub>b</sub> vale 1), ¿cuántos pasos son necesarios para ordenar la relación r1? Nota: realiza los cálculos con 2 decimales.",
+   "opciones": [
+    "7.",
+    "8.",
+    "9.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "r1 ocupa 540 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(540/3)⌉ = ⌈7,49⌉ = <b>8</b>. Siempre se redondea hacia arriba.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 27000 tuplas, r2 tiene 699900 tuplas, y en cada bloque caben como máximo 50 tuplas de r1 o 300 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "pasos-23b": {
+   "tema": 1,
+   "apunte": "12.4 Ordenación",
+   "enunciado": "En las condiciones del enunciado 1, si las relaciones no están ordenadas, y el tamaño de memoria M en el peor caso es de 3 bloques, de los que se asigna un bloque de memoria intermedia para cada relación de entrada (es decir, b<sub>b</sub> vale 1), ¿cuántos pasos son necesarios para ordenar la relación r1? Nota: realiza los cálculos con 2 decimales.",
+   "opciones": [
+    "7.",
+    "8.",
+    "9.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "r1 ocupa 1100 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(1100/3)⌉ = ⌈8,52⌉ = <b>9</b>. Siempre se redondea hacia arriba.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 44000 tuplas, r2 tiene 17500 tuplas, y en cada bloque caben como máximo 40 tuplas de r1 o 350 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "pasos-22a": {
+   "tema": 1,
+   "apunte": "12.4 Ordenación",
+   "enunciado": "En las condiciones del enunciado 1, si las relaciones no están ordenadas, y el tamaño de memoria M en el peor caso es de 3 bloques, de los que se asigna un bloque de memoria intermedia para cada relación de entrada (es decir, b<sub>b</sub> vale 1), ¿cuántos pasos son necesarios para ordenar la relación r1? Nota: realiza los cálculos con 2 decimales.",
+   "opciones": [
+    "7.",
+    "8.",
+    "9.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "r1 ocupa 500 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(500/3)⌉ = ⌈7,38⌉ = <b>8</b>. Siempre se redondea hacia arriba.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 13000 tuplas, r2 tiene 58000 tuplas, y en cada bloque caben como máximo 26 tuplas de r1 o 232 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
+  },
+  "estim-3": {
+   "tema": 2,
+   "apunte": "Otras operaciones",
+   "enunciado": "¿Cuál de las siguientes afirmaciones representa la forma de estimar el tamaño de los resultados de operaciones del álgebra relacional? n<sub>r</sub> es el número de tuplas de r y V(A, r) el número de valores distintos de A en r.<ol class=\"rom\"><li>El tamaño del resultado de una proyección de la forma Π<sub>A</sub>(r) es V(A, r).</li><li>El tamaño del resultado de una agregación de la forma <sub>A</sub>G<sub>F</sub>(r) es 1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I es correcta: la proyección elimina duplicados y queda una tupla por valor. II es falsa: hay una tupla por grupo, así que también es <b>V(A, r)</b>."
+  },
+  "vistas-1": {
+   "tema": 2,
+   "apunte": "13.5 Vistas",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre el mantenimiento incremental de las vistas materializadas?",
+   "opciones": [
+    "La actualización directa de la vista materializada definida por la función de agregación v = <sub>A</sub>G<sub>sum(B)</sub>(r) no es posible.",
+    "La actualización diferida de las vistas materializadas aumenta la sobrecarga de las transacciones de actualización.",
+    "La actualización directa de la vista materializada definida por la función de agregación v = <sub>A</sub>G<sub>avg(B)</sub>(r) no es posible.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 2,
+   "explicacion": "La <b>media</b> no se puede actualizar solo con la media antigua y la tupla nueva: hay que guardar la suma y el contador, y dividir. La suma sí se actualiza sumando o restando. La actualización diferida <b>reduce</b> la sobrecarga de la transacción, porque deja el trabajo para después."
+  },
+  "vistas-2": {
+   "tema": 2,
+   "apunte": "13.5 Vistas",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre el mantenimiento incremental de las vistas materializadas?<ol class=\"rom\"><li>La actualización directa de la vista materializada definida por la función de agregación v = <sub>A</sub>G<sub>sum(B)</sub>(r) es posible.</li><li>La actualización directa de la vista materializada definida por la función de agregación v = <sub>A</sub>G<sub>avg(B)</sub>(r) no es posible.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "La suma se actualiza sumando o restando el valor (con un contador para saber si el grupo queda vacío). La <b>media</b> no: hay que mantener suma y contador, y dividir."
+  },
+  "vistas-3": {
+   "tema": 2,
+   "apunte": "13.5 Vistas",
+   "enunciado": "Sobre el mantenimiento incremental de las vistas materializadas, ¿cuál de las siguientes constituye una función de agregación que define una vista materializada que no se puede actualizar de forma directa?",
+   "opciones": [
+    "v = <sub>A</sub>G<sub>sum(B)</sub>(r).",
+    "v = <sub>A</sub>G<sub>avg(B)</sub>(r).",
+    "v = <sub>A</sub>G<sub>count(B)</sub>(r).",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "La <b>media</b> no se puede calcular solo con la media antigua y la tupla que cambia: hay que guardar la suma y el contador. <code>sum</code> y <code>count</code> se actualizan sumando o restando."
+  },
+  "indice-vista-1": {
+   "tema": 2,
+   "apunte": "13.5 Vistas",
+   "enunciado": "Para las siguientes afirmaciones, decida cuáles de ellas son ciertas.<ol class=\"rom\"><li>Para una relación r(A, B, C) con un índice en A, puede haber consultas que se puedan responder solamente consultando el índice, sin consultar las tuplas de la relación.</li><li>Para una vista materializada definida por (r1 ⋈ r2), si se borra el 70 % de las tuplas de r1, es más eficiente la conservación incremental de la vista que volver a calcular la vista por completo.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I es correcta: por ejemplo, contar cuántas tuplas tienen A = 5 solo necesita el índice. II es falsa: con un cambio tan grande sale mejor <b>recalcular</b> con el 30 % que queda."
+  },
+  "indice-vista-2": {
+   "tema": 2,
+   "apunte": "13.5 Vistas",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>Para una relación r(A, B, C) con un índice en A, no hay consultas que se puedan responder solamente consultando el índice sin consultar las tuplas de la relación.</li><li>Para una vista materializada definida por (r1 ⋈ r2), siempre es más eficiente la conservación incremental de la vista que volverla a calcular por completo cada vez que cambien las relaciones r1 o r2.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "I es falsa: una consulta que solo pida valores de A se responde con el índice. II es falsa por el <b>«siempre»</b>: si cambia gran parte de r1 o r2, puede ser mejor recalcular."
+  },
+  "histogramas": {
+   "tema": 2,
+   "apunte": "Lo que guarda el catálogo",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>Los histogramas sirven para ayudar al programador de aplicaciones a redactar convenientemente las consultas.</li><li>Si se supone que las tuplas de una relación r se almacenan físicamente juntas en un archivo, entonces se cumple que b<sub>r</sub> = f<sub>r</sub>/n<sub>r</sub>, siendo n<sub>r</sub> el número de tuplas de r, b<sub>r</sub> el número de bloques que contienen tuplas de r, y f<sub>r</sub> el factor de bloqueo de r.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "I es falsa: los histogramas los usa el <b>optimizador</b> para estimar tamaños. II es falsa: está al revés; es b<sub>r</sub> = ⌈<b>n<sub>r</sub>/f<sub>r</sub></b>⌉."
+  },
+  "estim-reunion-2": {
+   "tema": 2,
+   "apunte": "Reunión",
+   "enunciado": "Dadas dos relaciones r y s, tales que n<sub>r</sub> es el número de tuplas de r y n<sub>s</sub> es el número de tuplas de s, ¿cuál de las siguientes afirmaciones es correcta sobre la estimación del tamaño de las reuniones?<ol class=\"rom\"><li>Si r y s no tienen ningún atributo en común, entonces como mucho la reunión tendrá n<sub>s</sub> tuplas.</li><li>Si r y s tienen en común el atributo A, que no es clave de r ni de s, entonces como mucho la reunión tendrá n<sub>s</sub> tuplas.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "I es falsa: sin atributos comunes es un producto cartesiano, con n<sub>r</sub> · n<sub>s</sub> tuplas. II es falsa: una tupla de s puede casar con muchas de r. El límite n<sub>s</sub> solo vale si A es <b>clave de r</b>."
+  },
+  "proyeccion-2": {
+   "tema": 2,
+   "apunte": "Otras operaciones",
+   "enunciado": "Dada una relación r de tamaño n<sub>r</sub>, que tiene un atributo A cuyos valores mínimo y máximo son min(A, r) y max(A, r), ¿cuál sería el tamaño estimado del resultado de la operación Π<sub>A</sub>(r)?",
+   "opciones": [
+    "n<sub>r</sub>/2.",
+    "max(A, r) − min(A, r).",
+    "V(A, r).",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "La proyección elimina duplicados, así que queda una tupla por cada valor distinto de A: <b>V(A, r)</b>."
+  },
+  "tam3-claves-2": {
+   "tema": 2,
+   "apunte": "Reunión",
+   "enunciado": "Considérense las relaciones r1(A, B, C), r2(C, D, E) y r3(E, F), cuyas claves principales son A, C y E respectivamente. Supóngase que r1 tiene 6900 tuplas, r2 tiene 7000 tuplas y r3 tiene 1900 tuplas. ¿Cuál de las siguientes opciones se aproxima más al tamaño de (r1 ⋈ r2) ⋈ r3? Realiza los cálculos con 2 decimales.",
+   "opciones": [
+    "7900 tuplas.",
+    "1000 tuplas.",
+    "15900 tuplas.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "C es clave de r2 y E es clave de r3: cada tupla de r1 casa como mucho con una de cada. El resultado tiene como mucho las tuplas de r1: <b>6900</b>, que no está entre las opciones."
+  },
+  "conjuncion-2": {
+   "tema": 2,
+   "apunte": "Selección",
+   "enunciado": "Siendo n<sub>r</sub> el número de tuplas de una relación r, V(A, r) el número de valores distintos que aparecen en r para el atributo A, y min(A, r) y max(A, r) los valores mínimo y máximo que toma A en r, ¿cuál de las siguientes expresiones representa el tamaño del resultado de la operación selección σ<sub>θ1 ∧ θ2 ∧ … ∧ θx</sub>(r), en la que las condiciones son independientes entre sí?",
+   "opciones": [
+    "V(A, r).",
+    "n<sub>r</sub> · (min(A, r) − max(A, r) / max(A, r) − min(A, r)).",
+    "n<sub>r</sub> · s₁ · s₂ · … · s<sub>x</sub>, donde s<sub>i</sub> es el tamaño de la operación σ<sub>θi</sub>(r).",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "Es n<sub>r</sub> · s₁ · s₂ · … · s<sub>x</sub> / <b>n<sub>r</sub><sup>x</sup></b>. A la opción c le falta dividir cada s<sub>i</sub> entre n<sub>r</sub>: los s<sub>i</sub> son tamaños, no probabilidades."
+  },
+  "disyuncion-2": {
+   "tema": 2,
+   "apunte": "Selección",
+   "enunciado": "Siendo n<sub>r</sub> el número de tuplas de una relación r, V(A, r) el número de valores distintos que aparecen en r para el atributo A, y min(A, r) y max(A, r) los valores mínimo y máximo que toma A en r, ¿cuál de las siguientes expresiones representa el tamaño del resultado de la operación selección σ<sub>θ1 ∨ θ2 ∨ … ∨ θx</sub>(r)?",
+   "opciones": [
+    "(1 − (1 − s₁/n<sub>r</sub>) · (1 − s₂/n<sub>r</sub>) · … · (1 − s<sub>x</sub>/n<sub>r</sub>)).",
+    "n<sub>r</sub> · s₁ · s₂ · … · s<sub>x</sub>, donde s<sub>i</sub> es el tamaño de la operación σ<sub>θi</sub>(r).",
+    "V(A, r).",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "La opción a es la <b>probabilidad</b> de que una tupla cumpla alguna condición. Para tener el tamaño hay que multiplicarla por n<sub>r</sub>, y falta."
+  },
+  "acid-def-aislamiento": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Definición: aunque se ejecuten varias transacciones concurrentemente, el sistema garantiza que, para cada par de transacciones T1 y T2, se cumple que, desde el punto de vista de T1, o bien T2 ha terminado su ejecución antes de que comience T1, o bien T2 ha comenzado su ejecución después de que termine T1. A esta propiedad se la denomina:",
+   "opciones": [
+    "Durabilidad.",
+    "Atomicidad.",
+    "Consistencia.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 3,
+   "explicacion": "Es la definición de <b>aislamiento</b>, que no está entre las opciones: cada transacción se ejecuta como si estuviera sola."
+  },
+  "acid-def-durabilidad": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Definición: las acciones de una transacción deben permanecer después de las caídas del sistema. A esta propiedad se la denomina:",
+   "opciones": [
+    "Durabilidad.",
+    "Atomicidad.",
+    "Consistencia.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 0,
+   "explicacion": "Es la <b>durabilidad</b>: lo comprometido no se pierde aunque el sistema falle."
+  },
+  "acid-def-atomicidad": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Definición: o bien todas las operaciones de la transacción se realizan adecuadamente en la base de datos, o bien no lo hace ninguna de ellas. A esta propiedad se la denomina:",
+   "opciones": [
+    "Durabilidad.",
+    "Atomicidad.",
+    "Consistencia.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 1,
+   "explicacion": "Es la <b>atomicidad</b>: todo o nada."
+  },
+  "acid-banco": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Se dispone de un sistema de bases de datos de un banco en el que existen dos transacciones en ejecución en un momento dado. La transacción T1 realiza una transferencia de 5000 euros desde una cuenta C1 a otra cuenta C2, mientras que la transacción T2 realiza otra transferencia de 2000 euros desde la cuenta C2 a la cuenta C3. No hay más transacciones en el sistema en este momento. Cuando comenzó la ejecución de las transacciones, C1 tenía un saldo de 8000 euros, C2 de 2000 euros y C3 de 4000 euros. Al finalizar todas las transacciones, C1 tiene un saldo de 3000 euros, C2 tiene 5000 euros y C3 tiene 3000 euros. En este caso, ¿cuáles de las propiedades ACID sabemos que no se han cumplido?",
+   "opciones": [
+    "Atomicidad.",
+    "Durabilidad.",
+    "Consistencia.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "Una transferencia no crea ni destruye dinero. Al principio había 8000 + 2000 + 4000 = 14 000 € y al final hay 3000 + 5000 + 3000 = <b>11 000 €</b>. C3 debería tener 6000. Se ha roto la consistencia."
+  },
+  "acid-doble-1": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Se dispone de un sistema de bases de datos en el cual tenemos un dato A=0 y dos transacciones, T1 y T2, ejecutándose de forma concurrente. En mitad de su ejecución, T1 escribe el valor A=10. Seguidamente, antes del compromiso de T1, T2 lee el valor de A, y lee A=10. Todas las transacciones se comprometen satisfactoriamente. En este caso, ¿cuál de las propiedades ACID sabemos que no se ha cumplido?<ol class=\"rom\"><li>Atomicidad.</li><li>Aislamiento.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "T2 ha visto un dato sin comprometer de T1: falla el <b>aislamiento</b>. Como las dos terminan bien, la atomicidad se cumple."
+  },
+  "acid-doble-2": {
+   "tema": 3,
+   "apunte": "Propiedades ACID",
+   "enunciado": "Se dispone de un sistema de bases de datos en el cual tenemos un dato A=0 y una transacción T1 ejecutándose en el sistema. En mitad de su ejecución, T1 escribe el valor A=10. Seguidamente, antes de su compromiso, T1 sufre un problema y no llega a alcanzar el compromiso. Seguidamente otra transacción T2 lee el valor de A, y lee A=10. En este caso, ¿cuál de las propiedades ACID sabemos que no se ha cumplido?<ol class=\"rom\"><li>Atomicidad.</li><li>Aislamiento.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "T1 falló, así que su escritura debía deshacerse y A volver a 0. Ha quedado a medias: falla la <b>atomicidad</b>. T2 empieza cuando T1 ya ha fallado, así que no es un problema de concurrencia.",
+   "duda": "Se podría defender a: T2 ha leído un dato que nunca se comprometió, y eso también se considera un fallo de aislamiento. Se elige b porque en otras convocatorias el mismo caso solo admite una respuesta, y la que encaja es la atomicidad."
+  },
+  "no-comprometida": {
+   "tema": 3,
+   "apunte": "14.8 Niveles",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre el nivel de aislamiento de transacciones de lectura no comprometida?",
+   "opciones": [
+    "Si una transacción T1 lee un dato A que ha sido escrito por otra transacción T2 que no ha sido comprometida, de forma que A pasa de valer 0 a valer 1, T1 obtiene que el valor de A es 1.",
+    "Si una transacción T1 lee un dato A que ha sido escrito por otra transacción T2 que no ha sido comprometida, de forma que A pasa de valer 0 a valer 1, T1 obtiene que el valor de A es 0.",
+    "Si una transacción T1 lee un dato A que ha sido escrito por otra transacción T2 que no ha sido comprometida, de forma que A pasa de valer 0 a valer 1, T1 retrocede porque no puede acceder al dato.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 0,
+   "explicacion": "Es el nivel más bajo: permite <b>leer datos sin comprometer</b>, así que T1 ve el 1 que ha escrito T2."
+  },
+  "conf-20a": {
+   "tema": 3,
+   "apunte": "14.6 Secuencialidad",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a conflictos?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 4 de T1.",
+    "Eliminar la instrucción de la línea 6 de T1.",
+    "Eliminar la instrucción de la línea 10 de T1.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 3,
+   "explicacion": "T2 lee B (3) antes de que T1 lo escriba (6): T2 → T1. T1 escribe B (6) antes que T2 (12): T1 → T2. Hay ciclo. Quitar 4 o 10 no toca B. Al quitar 6 queda A: T1 lee (4) antes de que T2 escriba (8), T1 → T2, y T2 escribe (8) antes que T1 (10), T2 → T1. <b>Sigue el ciclo</b>.",
+   "figura": "p20a"
+  },
+  "vista-20a": {
+   "tema": 3,
+   "apunte": "¿Es la única definición?",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a vistas?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 4 de T1.",
+    "Eliminar la instrucción de la línea 6 de T1.",
+    "Eliminar la instrucción de la línea 12 de T2.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 3,
+   "explicacion": "Ninguna sirve. Al quitar 4 o 6, T2 lee el B inicial o T1 el A inicial, pero la última escritura del dato obliga al orden contrario. Al quitar 12, T1 lee el A inicial (va primero) y hace la última escritura de A (va después). Se ha comprobado con las dos ejecuciones en serie.",
+   "figura": "p20a"
+  },
+  "conf-22a": {
+   "tema": 3,
+   "apunte": "14.6 Secuencialidad",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a conflictos?",
+   "opciones": [
+    "Añadir la instrucción escribir(B) en la línea 6 de T1.",
+    "Añadir la instrucción escribir(C) en la línea 16 de T2.",
+    "Añadir la instrucción escribir(A) en la línea 16 de T1.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "El único conflicto es T2 → T1, porque T2 escribe A (9) y T1 lo lee (13): ya es secuenciable. Con a, T1 escribiría B antes que T2 (11); con b, T1 escribe C (15) antes que T2 (16): las dos añaden T1 → T2 y crean un ciclo. Con c se añade otro <b>T2 → T1</b>, y no hay ciclo.",
+   "figura": "p22a"
+  },
+  "vista-22b": {
+   "tema": 3,
+   "apunte": "¿Es la única definición?",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a vistas?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 15.",
+    "Eliminar la instrucción de la línea 1.",
+    "Ninguna de las restantes.",
+    "Eliminar la instrucción de la línea 17."
+   ],
+   "correcta": 2,
+   "explicacion": "T1 lee el A que escribió T2 (11 → 13): T2 iría antes. Pero T2 lee el B de T1 (5 → 15) y además escribe B el último (17): T1 iría antes. Quitar solo 15 o solo 17 deja la otra razón, y quitar 1 no cambia nada.",
+   "figura": "p22d"
+  },
+  "conf-22s": {
+   "tema": 3,
+   "apunte": "14.6 Secuencialidad",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a conflictos?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 5.",
+    "Eliminar la instrucción de la línea 11.",
+    "Eliminar las instrucciones de las líneas 5 y 11.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "T1 escribe B (17) antes que T2 (19): <b>T1 → T2</b>, y ninguna opción lo quita. En sentido contrario, T2 lee C (3) antes de que T1 lo escriba (13): <b>T2 → T1</b>, y tampoco lo quita ninguna. El ciclo permanece.",
+   "figura": "p22f"
+  },
+  "vista-22s": {
+   "tema": 3,
+   "apunte": "¿Es la única definición?",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a vistas?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 19.",
+    "Eliminar la instrucción de la línea 1.",
+    "Eliminar las instrucciones de las líneas 1 y 19.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "T1 lee el C que escribió T2 (5 → 9), así que solo vale el orden T2, T1. Lo impiden dos cosas: T1 lee el A inicial (1), antes de que T2 lo escriba, y T2 escribe B el último (19). Hay que <b>quitar las dos</b>.",
+   "figura": "p22f"
+  },
+  "vista-24s": {
+   "tema": 3,
+   "apunte": "¿Es la única definición?",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a vistas?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 13 de T1.",
+    "Eliminar la instrucción de la línea 17 de T2.",
+    "Eliminar la instrucción de la línea 11 de T2.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "T1 hace la última escritura de A (5), después de las de T2: T2 iría antes. Pero T2 lee el B que escribió T1 (15): T1 iría antes. Ninguna eliminación quita las dos razones; al quitar 13, T2 sigue leyendo el B de la línea 7.",
+   "figura": "p24b"
+  },
+  "conf-24s": {
+   "tema": 3,
+   "apunte": "14.6 Secuencialidad",
+   "enunciado": "¿Tras aplicar cuál de las siguientes modificaciones sobre la planificación de la tabla se obtiene como resultado una planificación secuenciable en cuanto a conflictos?",
+   "opciones": [
+    "Eliminar la instrucción de la línea 3 de T2.",
+    "Eliminar la instrucción de la línea 13 de T1.",
+    "Eliminar la instrucción de la línea 7 de T1.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "T1 escribe A (1) antes que T2 (3 y 5): T1 → T2. T2 escribe A (5) antes de que T1 lo escriba (11): T2 → T1. Quitar 3 deja la escritura de la línea 5; quitar 13 o 7 no toca esos conflictos. <b>El ciclo sigue</b>.",
+   "figura": "p24c"
+  },
+  "recup-20b": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es recuperable.</li><li>Es sin cascada.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "T2 lee B (9), que escribió T1 (7) sin comprometer: <b>no es sin cascada</b>. Pero T1 compromete (11) antes que T2 (12): es recuperable.",
+   "figura": "p20b"
+  },
+  "recup-20b-r": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes modificaciones realizadas sobre la planificación de la tabla da como resultado una planificación recuperable?<ol class=\"rom\"><li>Eliminar la instrucción de la línea 5 de T1.</li><li>Eliminar la instrucción de la línea 3 de T1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "La planificación ya es recuperable, porque T2 lee B de T1 y compromete después que T1. Quitar esas líneas no cambia ese orden, así que <b>las dos siguen siendo recuperables</b>.",
+   "figura": "p20b"
+  },
+  "recup-20b-c": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes modificaciones realizadas sobre la planificación de la tabla da como resultado una planificación sin cascada?<ol class=\"rom\"><li>Eliminar la instrucción de la línea 5 de T1.</li><li>Eliminar la instrucción de la línea 3 de T1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "El problema está en <b>B</b>: T2 lo lee (9) antes de que T1 comprometa (11). Las líneas 3 y 5 son de A, así que quitarlas no lo arregla.",
+   "figura": "p20b"
+  },
+  "recup-22a": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es sin cascada.</li><li>Es recuperable.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "T3 lee A (7), escrito por T1 (1), que aún no ha comprometido: <b>no es sin cascada</b>. T1 compromete en 16 y T3 en 22: es recuperable. T2 solo usa C.",
+   "figura": "p22b"
+  },
+  "recup-22b": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es recuperable.</li><li>Es sin cascada.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "El único dato que pasa de una a otra es C: lo escribe T1 y lo lee T2. En la tabla, T1 <b>compromete antes</b> de esa lectura, así que es sin cascada y, por tanto, recuperable.",
+   "figura": "p22c",
+   "duda": "Los números de línea del examen están desordenados: el compromiso de T1 lleva el 15 y aparece antes que leer(C), que lleva el 11. Aquí se sigue el orden en que aparecen las filas. Si se siguieran los números, T2 leería C antes del compromiso y la respuesta sería b."
+  },
+  "recup-22s": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es recuperable.</li><li>Es sin cascada.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "T2 lee B (5), escrito por T1 (3), que aún no ha comprometido: <b>no es sin cascada</b>. T1 compromete antes que T2: es recuperable. Los números de línea están desordenados en el examen, pero no cambian la respuesta.",
+   "figura": "p22e"
+  },
+  "recup-23a": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es sin cascada.</li><li>Es recuperable.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "T3 lee A (18) cuando T1 <b>ya ha comprometido</b> (16). T2 solo usa C. Nadie lee datos sin comprometer: es sin cascada y, por tanto, recuperable.",
+   "figura": "p23a"
+  },
+  "recup-23b": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es sin cascada.</li><li>Es recuperable.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "T3 lee A (11) cuando T1 <b>ya ha comprometido</b> (9). T2 solo usa C. Es sin cascada y, por tanto, recuperable.",
+   "figura": "p23b"
+  },
+  "recup-24s": {
+   "tema": 3,
+   "apunte": "Aislamiento y atomicidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre la planificación de la tabla?<ol class=\"rom\"><li>Es recuperable.</li><li>Es sin cascada.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "T2 lee B y A de T1 (3 y 9) y compromete (11) <b>antes que T1</b> (13). Si T1 fallara después, T2 no se podría deshacer: no es recuperable y, por tanto, tampoco sin cascada.",
+   "figura": "p24a"
+  },
+  "marcas-leer": {
+   "tema": 4,
+   "apunte": "15.4 Protocolos",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre el protocolo de ordenación por marcas temporales (MT)? Supongamos una transacción Ti que emite una orden leer(Q):<ol class=\"rom\"><li>Si MT(Ti) &lt; MT-escritura(Q), la operación leer se ejecuta y la MT-lectura(Q) se actualiza a MT(Ti).</li><li>Si MT(Ti) ≥ MT-escritura(Q), la operación leer se ejecuta, y la MT-lectura(Q) se actualiza a max(MT-lectura(Q), MT(Ti)).</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "I es falsa: Ti llega tarde, porque el valor que debía leer ya se ha sobrescrito; se <b>rechaza y retrocede</b>. II es la regla correcta."
+  },
+  "marcas-escribir": {
+   "tema": 4,
+   "apunte": "15.4 Protocolos",
+   "enunciado": "Sobre el protocolo de ordenación por marcas temporales (MT), supongamos una transacción Ti que emite una orden escribir(Q):<ol class=\"rom\"><li>Si MT(Ti) &lt; MT-escritura(Q), la escritura se rechaza y Ti retrocede.</li><li>Si MT(Ti) &lt; MT-lectura(Q), la escritura se ejecuta y se asigna la MT-escritura(Q) a MT(Ti).</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I es la regla del protocolo básico (con la regla de Thomas se ignoraría la escritura). II es falsa: otra transacción posterior ya leyó el valor anterior, así que se <b>rechaza y Ti retrocede</b>."
+  },
+  "marcas-2": {
+   "tema": 4,
+   "apunte": "15.4 Protocolos",
+   "enunciado": "Si estamos utilizando el protocolo de ordenación por marcas temporales…<ol class=\"rom\"><li>Si una transacción T1 ejecuta escribir(Q), y su marca temporal MT(T1) es mayor que marca-temporal-L(Q) y que marca-temporal-E(Q), entonces se ejecuta la operación escribir y se asigna a marca-temporal-E(Q) el valor de MT(T1).</li><li>Si una transacción T1 ejecuta escribir(Q), y su marca temporal MT(T1) es mayor que marca-temporal-E(Q), entonces se rechaza la operación escribir y T1 retrocede.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I es la regla correcta. II es falsa: se rechaza cuando la marca de T1 es <b>menor</b>, es decir, cuando llega tarde."
+  },
+  "marcas-inanicion": {
+   "tema": 4,
+   "apunte": "15.2 Tratamiento",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es correcta?<ol class=\"rom\"><li>Si una transacción T1 ejecuta leer(Q) y su marca temporal, MT(T1), es mayor o igual que marca-temporal-E(Q), se ejecuta la operación leer y marca-temporal-L(Q) se asigna al máximo valor de marca-temporal-L(Q) y de MT(T1).</li><li>Si se utilizan esquemas de evitación de interbloqueos, es imposible que haya inanición.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I es la regla de lectura. II es falsa: evitar interbloqueos no basta; una transacción puede retroceder <b>una y otra vez</b>. Para evitarlo debe conservar su marca temporal al reiniciarse."
+  },
+  "gran-implicito": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es correcta?<ol class=\"rom\"><li>En el protocolo de granularidad múltiple, cuando una transacción bloquea un nodo de forma explícita en modo exclusivo o compartido, implícitamente bloquea los nodos hijos de ese nodo.</li><li>Utilizando el protocolo de ordenación por marcas temporales, si una transacción T1 ejecuta leer(Q) y su marca temporal, MT(T1), es mayor o igual que marca-temporal-E(Q), ejecuta la operación leer y marca-temporal-L(Q) se asigna al máximo valor de marca-temporal-L(Q) y de MT(T1).</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "I es correcta: un bloqueo C o X en un nodo vale para <b>todos sus descendientes</b>, sin pedirlos uno a uno. II es la regla de lectura de las marcas temporales."
+  },
+  "matriz-1": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "¿Cuál de las siguientes opciones representa contenidos correctos de la matriz de compatibilidad del protocolo de bloqueo de granularidad múltiple?<ol class=\"rom\"><li>IXC – IC: Falso.</li><li>IXC – C: Falso.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "IXC es compatible <b>solo con IC</b>. Por eso I debería decir «Cierto», y II está bien."
+  },
+  "matriz-2": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "¿Cuál de las siguientes opciones representa contenidos INCORRECTOS de la matriz de compatibilidad del protocolo de bloqueo de granularidad múltiple?",
+   "opciones": [
+    "IC – IC: Cierto.",
+    "C – IXC: Falso.",
+    "C – IX: Cierto.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "C e IX son <b>incompatibles</b>: una lee todo el subárbol y la otra va a escribir en alguna parte de él. Las otras dos entradas son correctas."
+  },
+  "matriz-3": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "¿Cuál de las siguientes opciones representa contenidos correctos de la matriz de compatibilidad del protocolo de bloqueo de granularidad múltiple?<ol class=\"rom\"><li>C – IX: Cierto.</li><li>C – IXC: Falso.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "C solo es compatible con <b>IC y C</b>. Así, C – IX es Falso (I está mal) y C – IXC es Falso (II está bien)."
+  },
+  "gran-todo": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "En la base de datos de granularidad múltiple que se muestra en la figura, ¿cuántos bloqueos son necesarios para que una transacción lea toda la base de datos? Nota: supongamos que la figura muestra todos los nodos de la base de datos.",
+   "opciones": [
+    "1 bloqueo.",
+    "13 bloqueos.",
+    "7 bloqueos.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "Basta <b>un bloqueo C en la raíz</b> (BD): los descendientes quedan bloqueados de forma implícita.",
+   "figura": "arbolA"
+  },
+  "gran-archivo": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "En la base de datos de granularidad múltiple que se muestra en la figura, ¿cuántos bloqueos son necesarios para que una transacción lea todos los registros del archivo Aa?",
+   "opciones": [
+    "1 bloqueo.",
+    "3 bloqueos.",
+    "6 bloqueos.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "De la raíz a las hojas: <b>IC en BD, IC en Z1 y C en Aa</b>. Los registros quedan bloqueados de forma implícita.",
+   "figura": "arbolA"
+  },
+  "gran-escribir": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "Dada la base de datos que sigue el protocolo de bloqueo de granularidad múltiple cuya estructura se muestra en la figura, ¿cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>La tabla muestra la sucesión de bloqueos que una transacción T1 tiene que conseguir para escribir todos los registros del archivo A1.</li><li>Si una nueva transacción T2 deseara escribir el registro R21, puede realizar los bloqueos necesarios para esto en presencia de los bloqueos que se muestran en la tabla.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "I es correcta: intención IX desde la raíz y X en A1. II es correcta: T2 pide IX en BD, Z1 y A2, y X en R21; <b>IX es compatible con IX</b>, y A2 no está bloqueado.",
+   "figura": "gEsc"
+  },
+  "gran-leer": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "Dada la base de datos que sigue el protocolo de bloqueo de granularidad múltiple cuya estructura se muestra en la figura, ¿cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>La tabla muestra la sucesión de bloqueos que una transacción T1 tiene que conseguir para leer todos los registros del archivo A1.</li><li>Suponiendo que los bloqueos que se muestran en la tabla son correctos, si una nueva transacción T2 deseara escribir el registro R31, podría hacerlo sin problema.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "I es falsa: faltan <b>IC en BD y en Z1</b>, y sobran los de R11 y R12, ya incluidos en C de A1. II es correcta: T2 usa BD, Z1, A3 y R31, y nada de eso choca con los bloqueos de A1.",
+   "figura": "gLee"
+  },
+  "gran-mal": {
+   "tema": 4,
+   "apunte": "15.3 Granularidad",
+   "enunciado": "Dada la base de datos que sigue el protocolo de bloqueo de granularidad múltiple cuya estructura se muestra en la figura, ¿cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>Si tenemos una base de datos en la que hay un único bloqueo bloquear-X(BD), y una transacción T deseara leer el registro R21, T puede realizar los bloqueos necesarios.</li><li>La tabla muestra la sucesión de bloqueos que una transacción T1 tiene que conseguir para escribir todos los registros del archivo A1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "I es falsa: T necesita IC en BD, y <b>X no es compatible con nada</b>. II es falsa: está al revés. Se bloquea de la raíz a las hojas: IX en BD, IX en Z1 y X en A1.",
+   "figura": "gMal"
+  },
+  "instantaneas-2": {
+   "tema": 4,
+   "apunte": "15.7 Aislamiento",
+   "enunciado": "Tenemos un sistema con dos transacciones concurrentes, T1 y T2, que actúan sobre el mismo elemento de datos, D. La transacción T1 es la primera en escribir el dato D, seguida de T2. Por otro lado, T2 es la primera en alcanzar el estado de parcialmente comprometida. En estas circunstancias, ¿cuál de las siguientes afirmaciones sabemos que es cierta?<ol class=\"rom\"><li>Según el esquema «la primera actualización gana», T1 continúa su ejecución mientras que T2 debe esperar para finalizar su ejecución satisfactoriamente.</li><li>Según el esquema «el primer compromiso gana», T1 continúa su ejecución mientras que T2 aborta.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 1,
+   "explicacion": "I: T1 tiene el bloqueo de D y T2 <b>espera</b>. II es falsa: con el primer compromiso gana quien llega antes a comprometer, que es <b>T2</b>; aborta T1.",
+   "duda": "La frase de la espera es ambigua. T2 espera el bloqueo de T1, pero solo termina bien si T1 aborta; si T1 compromete, T2 aborta. Aquí se da por correcta porque describe la espera. Si se entiende que T2 acabará bien tras esperar, sería falsa."
+  },
+  "instantaneas-3": {
+   "tema": 4,
+   "apunte": "15.7 Aislamiento",
+   "enunciado": "Tenemos un sistema con dos transacciones concurrentes, T1 y T2, que actúan sobre el mismo elemento de datos, D. La transacción T1 es la primera en escribir el dato D, seguida de T2. Por otro lado, T2 es la primera en alcanzar el estado de parcialmente comprometida. En estas circunstancias, ¿cuál de las siguientes afirmaciones sabemos que es cierta?<ol class=\"rom\"><li>Según el esquema «el primer compromiso gana», T1 acaba abortando mientras que T2 se compromete finalmente.</li><li>Según el esquema «la primera actualización gana», T1 continúa su ejecución mientras que T2 debe esperar para finalizar su ejecución satisfactoriamente.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "I: T2 llega antes a comprometer, así que <b>gana T2</b> y T1 aborta. II: con la primera actualización, T1 tiene el bloqueo de D y T2 espera.",
+   "duda": "La frase de la espera es ambigua. T2 espera el bloqueo de T1, pero solo termina bien si T1 aborta; si T1 compromete, T2 aborta. Aquí se da por correcta porque describe la espera. Si se entiende que T2 acabará bien tras esperar, sería falsa."
+  },
+  "multiversion-2": {
+   "tema": 4,
+   "apunte": "15.6 Esquemas",
+   "enunciado": "En un sistema de bases de datos que utiliza ordenación por marcas temporales multiversión se produce la secuencia de acciones que se indica en la tabla. ¿Cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>Tras ejecutarse la orden de la línea 2, no hay necesidad de crear nueva versión de Q, ya que MT-Escritura(Q) = MT(T1).</li><li>Tras ejecutarse la orden de la línea 3, se crea una nueva versión de Q (por ejemplo, denominada Q2) tal que MarcaTemporal-Lectura(Q2) = MarcaTemporal(T2) y MarcaTemporal-Escritura(Q2) = MarcaTemporal(T2).</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "I es falsa: es la primera escritura de T1. La versión que había no la escribió T1, así que se <b>crea una nueva</b>. (En la línea 6 T1 vuelve a escribir y ahí sí sobrescribiría la suya.) II es falsa: la línea 3 es una <b>lectura</b>, y leer nunca crea versiones.",
+   "figura": "m23"
+  },
+  "multiversion-3": {
+   "tema": 4,
+   "apunte": "15.6 Esquemas",
+   "enunciado": "En un sistema de bases de datos que utiliza ordenación por marcas temporales multiversión se produce la secuencia de acciones que se indica en la tabla. ¿Cuál de las siguientes afirmaciones es cierta?<ol class=\"rom\"><li>Tras ejecutarse la orden de la línea 3, se crea una nueva versión de Q (por ejemplo, denominada Q2) tal que MarcaTemporal-Lectura(Q2) = MarcaTemporal(T2) y MarcaTemporal-Escritura(Q2) = MarcaTemporal(T2).</li><li>Tras ejecutarse la orden de la línea 4, se crea una nueva versión de Q (por ejemplo, denominada Q2) tal que MarcaTemporal-Lectura(Q2) = MarcaTemporal(T2) y MarcaTemporal-Escritura(Q2) = MarcaTemporal(T2).</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "I es falsa: la línea 3 es una <b>lectura</b>, y leer nunca crea versiones; solo actualiza la marca de lectura. II es correcta: la línea 4 es la primera escritura de T2 y crea una versión con las dos marcas iguales a MT(T2).",
+   "figura": "m23"
+  },
+  "grado2-22": {
+   "tema": 4,
+   "apunte": "15.9 Niveles",
+   "enunciado": "¿Cuál de las siguientes opciones representa una instrucción que, al añadirla a la planificación siguiente, hace que la planificación resultante tenga consistencia de grado dos?",
+   "opciones": [
+    "desbloquear(C) en la línea 10 de T1.",
+    "desbloquear(C) en la línea 18 de T1.",
+    "desbloquear(C) en la línea 30 de T1.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "C está bloqueado en modo <b>exclusivo</b>, y en grado dos los exclusivos se mantienen hasta el compromiso (33). Las tres opciones lo sueltan antes. Además, la tabla ya suelta antes de tiempo los exclusivos de B y E.",
+   "figura": "g22"
+  },
+  "grado2-23": {
+   "tema": 4,
+   "apunte": "15.9 Niveles",
+   "enunciado": "¿Cuál de las siguientes opciones representa un cambio que, al aplicarlo a la planificación de la tabla, hace que la planificación resultante tenga consistencia de grado dos?<ol class=\"rom\"><li>Añadir desbloquear(A) a la línea 24 de T1.</li><li>Añadir desbloquear(A) a la línea 6 de T1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "A está en modo <b>compartido</b> y se podría soltar en cualquier momento tras leerlo. Pero la tabla ya incumple el grado dos por otra razón: T1 suelta el exclusivo de C (11) antes de comprometer (27), y T2 el de D (23) antes de comprometer (25). Ningún cambio en A lo arregla.",
+   "figura": "g23",
+   "duda": "Si el examen quería preguntar solo por el bloqueo de A, la respuesta prevista sería a, porque un bloqueo compartido se puede soltar en 6 y en 24. En 2026 salió una tabla con el mismo defecto y ninguna opción lo tenía en cuenta. Con la regla del libro (15.9.1, p. 345), la respuesta es d. En el examen, explícalo en hoja aparte."
+  },
+  "grado2-24": {
+   "tema": 4,
+   "apunte": "15.9 Niveles",
+   "enunciado": "¿Cuál de las siguientes opciones representa un cambio que, al aplicarlo a la planificación de la tabla, hace que la planificación resultante tenga consistencia de grado dos?<ol class=\"rom\"><li>Añadir desbloquear(A) a la línea 6 de T1.</li><li>Añadir desbloquear(A) a la línea 24 de T1.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 3,
+   "explicacion": "A está en modo <b>compartido</b> y se podría soltar en cualquier momento tras leerlo. Pero la tabla ya incumple el grado dos por otra razón: T1 suelta el exclusivo de C (15) antes de comprometer (27), y T2 el de D (23) antes de comprometer (25). Ningún cambio en A lo arregla.",
+   "figura": "g24",
+   "duda": "Si el examen quería preguntar solo por el bloqueo de A, la respuesta prevista sería a, porque un bloqueo compartido se puede soltar en 6 y en 24. En 2026 salió una tabla con el mismo defecto y ninguna opción lo tenía en cuenta. Con la regla del libro (15.9.1, p. 345), la respuesta es d. En el examen, explícalo en hoja aparte."
+  },
+  "directorios": {
+   "tema": 5,
+   "apunte": "21.9 Directorios",
+   "enunciado": "¿Cuál de las siguientes afirmaciones es cierta sobre los directorios?<ol class=\"rom\"><li>Mientras avanzan por el directorio, los usuarios solo pueden encontrar documentos sobre el tema en el que están interesados.</li><li>En el grafo dirigido acíclico (GAD) del directorio, nada impide que se pueda llegar a cada nodo por más de un camino.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "I es falsa por el <b>«solo»</b>: al avanzar también se encuentran documentos y categorías relacionados. II es correcta: es un grafo acíclico y no un árbol, precisamente porque un tema puede estar en varias categorías."
+  },
+  "relevancia-pesos": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Si deseamos calcular la relevancia de un documento d para un conjunto de términos dado, teniendo en cuenta el peso de cada uno de los términos, esto se realiza con la fórmula…",
+   "opciones": [
+    "r(d, C) = Σ<sub>t∈C</sub> TF(d, t) · IDF(t), donde d es un documento y C es un conjunto de términos.",
+    "r(d, C) = TF(d, t) · IDF(t) / p(t), donde d es un documento, C es un conjunto de términos y p(t) es el peso del término t en la consulta.",
+    "r(d, C) = Σ<sub>t∈C</sub> TF(d, t) · p(t) · IDF(t), donde d es un documento, C es un conjunto de términos y p(t) es el peso del término t en la consulta.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 2,
+   "explicacion": "Se suma para todos los términos, y cada uno se <b>multiplica</b> por su peso. La opción a es la fórmula sin pesos."
+  },
+  "tfidf-22": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento D que tiene 3300 términos, y el término «aprobado» aparece 40 veces. Si en el sistema tenemos 669 documentos que contienen el término «aprobado», ¿cuál de las siguientes opciones se aproxima más a la relevancia del documento D para el término «aprobado»? Nota: utiliza 4 decimales para los cálculos intermedios, pero coge todos los decimales del resultado final.",
+   "opciones": [
+    "0,0023311.",
+    "0,0000117.",
+    "0,5534234.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "TF = log₁₀(1 + 40/3300) = 0,0052. IDF = 1/669 = 0,0015. Relevancia = 0,0052 · 0,0015 = <b>0,0000078</b>."
+  },
+  "tfidf-24": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento D que tiene 3300 términos, y el término «aprobado» aparece 40 veces. Si en el sistema tenemos 669 documentos que contienen el término «aprobado», ¿cuál de las siguientes opciones se aproxima más a la relevancia del documento D para el término «aprobado»? Nota: utiliza 4 decimales para los cálculos intermedios, pero coge todos los decimales del resultado final.",
+   "opciones": [
+    "0,0000078.",
+    "0,0000117.",
+    "0,5534234.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "TF = log₁₀(1 + 40/3300) = 0,0052. IDF = 1/669 = 0,0015. Relevancia = 0,0052 · 0,0015 = <b>0,0000078</b>."
+  },
+  "tfidf-23": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento D que tiene 5500 términos, y el término «aprobado» aparece 50 veces. Si en el sistema tenemos 888 documentos que contienen el término «aprobado», ¿cuál de las siguientes opciones se aproxima más a la relevancia del documento D para el término «aprobado»? Nota: utiliza 4 decimales para los cálculos intermedios, pero coge todos los decimales del resultado final.",
+   "opciones": [
+    "0,00233121.",
+    "0,55003424.",
+    "0,00000429.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 2,
+   "explicacion": "TF = log₁₀(1 + 50/5500) = 0,0039. IDF = 1/888 = 0,0011. Relevancia = 0,0039 · 0,0011 = <b>0,00000429</b>."
+  },
+  "idf-22": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento d que tiene 5005 términos, y el término «suerte» aparece 90 veces. Si en el sistema tenemos 500 documentos que contienen el término «suerte», ¿cuál de las siguientes opciones se aproxima más al valor de la métrica IDF para este término? Nota: haz los cálculos con 4 decimales.",
+   "opciones": [
+    "0,002.",
+    "0,0394.",
+    "0,0075.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "IDF = 1/n(t) = 1/500 = <b>0,002</b>. Los demás datos sobran."
+  },
+  "idf-24": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento d que tiene 766 términos, y el término «suerte» aparece 42 veces. Si en el sistema tenemos 350 documentos que contienen el término «suerte», ¿cuál de las siguientes opciones se aproxima más al valor de la métrica IDF para este término? Nota: haz los cálculos con 4 decimales.",
+   "opciones": [
+    "0,0029.",
+    "0,3371.",
+    "0,1903.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "IDF = 1/n(t) = 1/350 = <b>0,0029</b>. Los demás datos sobran."
+  },
+  "tf-24": {
+   "tema": 5,
+   "apunte": "TF-IDF",
+   "enunciado": "Supongamos un documento d que tiene 766 términos, y el término «suerte» aparece 42 veces. ¿Cuál de las siguientes opciones se aproxima más al valor de la métrica TF para estos término y documento? Nota: haz los cálculos con 4 decimales.",
+   "opciones": [
+    "0,1503.",
+    "0,0232.",
+    "0,8093.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 1,
+   "explicacion": "TF = log₁₀(1 + 42/766) = log₁₀(1,0548) = <b>0,0232</b>."
+  },
+  "caminos": {
+   "tema": 5,
+   "apunte": "PageRank",
+   "enunciado": "¿Cuáles de las siguientes técnicas están basadas en el análisis de los posibles caminos para ir desde una página P hacia otras páginas P′ siguiendo los enlaces que contengan?<ol class=\"rom\"><li>TF-IDF.</li><li>PageRank.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "<b>PageRank</b> imagina un paseo al azar siguiendo enlaces. TF-IDF solo cuenta términos y no mira los enlaces."
+  },
+  "red-lan": {
+   "tema": 6,
+   "apunte": "17.5 Tipos de redes",
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe mejor la figura?",
+   "opciones": [
+    "Es una red de área extensa (WAN).",
+    "Es una red de área local (LAN).",
+    "Es una red de área de almacenamiento (SAN).",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 1,
+   "explicacion": "Son pocos equipos cercanos (estaciones, un portátil y servidores) unidos por una pasarela: una <b>LAN</b>. En una SAN se verían bancos de discos, y en una WAN, sitios lejanos.",
+   "figura": "red"
+  },
+  "ampl-ejes": {
+   "tema": 6,
+   "apunte": "Ganancia de velocidad",
+   "enunciado": "Sea Q una tarea cuyo tiempo de ejecución en una máquina Mp es Tp, y Qg otra tarea N veces más grande que Q cuyo tiempo de ejecución en otra máquina paralela Mg es Tg, siendo Mg N veces más grande que Mp. ¿Cuál de las siguientes afirmaciones es cierta sobre los conceptos representados en la figura?",
+   "opciones": [
+    "Concepto 1 representa Tg/Tp.",
+    "Concepto 2 representa el tamaño del problema.",
+    "Concepto 2 representa Tp/Tg.",
+    "Ninguna de las anteriores."
+   ],
+   "correcta": 1,
+   "explicacion": "Aquí los conceptos son los <b>ejes</b>. La ampliabilidad es Tp/Tg (vertical, concepto 1) según crece el <b>tamaño del problema</b> (horizontal, concepto 2).",
+   "figura": "amplEjes"
+  },
+  "arq-muchos": {
+   "tema": 6,
+   "apunte": "Cuatro arquitecturas",
+   "enunciado": "¿Qué tipo de arquitectura es la más adecuada si deseamos diseñar un sistema que sea ampliable y que pueda admitir con facilidad un gran número de procesadores?",
+   "opciones": [
+    "Procesador compartido.",
+    "Memoria compartida.",
+    "Disco compartido.",
+    "Sin compartimiento."
+   ],
+   "correcta": 3,
+   "explicacion": "<b>Sin compartimiento</b>: cada nodo tiene su memoria y sus discos, y crece a miles de procesadores. En las otras, el bus o los discos compartidos acaban siendo un cuello de botella."
+  },
+  "gan-3": {
+   "tema": 6,
+   "apunte": "Ganancia de velocidad",
+   "enunciado": "Sea Q una tarea cuyo tiempo de ejecución en una máquina Mp es Tp, y Tg su tiempo de ejecución en una máquina más grande Mg, donde Mg es N veces más grande que Mp. ¿Cuál de las siguientes afirmaciones es cierta sobre los conceptos representados en la figura?",
+   "opciones": [
+    "Concepto 2 representa la ampliabilidad sublineal.",
+    "Concepto 1 representa la ampliabilidad sublineal.",
+    "Concepto 2 representa la ganancia de velocidad lineal.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 3,
+   "explicacion": "La gráfica es de <b>ganancia de velocidad</b>: la misma tarea con más recursos. El concepto 1 es la lineal y el 2 la <b>sublineal</b>. Ninguna opción lo dice bien.",
+   "figura": "ganancia"
+  },
+  "2pc-2": {
+   "tema": 7,
+   "apunte": "Compromiso de dos fases",
+   "enunciado": "Sobre el protocolo de compromiso de las dos fases…<ol class=\"rom\"><li>Si todos los sitios donde se ha ejecutado una transacción T añaden &lt;T preparada&gt; a su registro histórico, entonces T se comprometerá si no surge ningún problema.</li><li>Si un sitio añade &lt;No T&gt; a su registro histórico, significa que la transacción T tiene un problema y va a abortar.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 0,
+   "explicacion": "I: si todos votan a favor, el coordinador compromete. II: basta <b>un voto en contra</b> para que T aborte en todos los sitios."
+  },
+  "replica-4": {
+   "tema": 7,
+   "apunte": "Réplica",
+   "enunciado": "En un sistema de base de datos distribuida, ¿cuál de las siguientes afirmaciones es cierta sobre la replicación?<ol class=\"rom\"><li>Entre sus características se encuentra que el control de la concurrencia es bastante simple.</li><li>Las consultas sobre una relación r se pueden procesar en un único sitio.</li></ol>",
+   "opciones": [
+    "I. Correcta. II. Correcta.",
+    "I. Correcta. II. Falsa.",
+    "I. Falsa. II. Correcta.",
+    "I. Falsa. II. Falsa."
+   ],
+   "correcta": 2,
+   "explicacion": "I es falsa: hay que coordinar todas las copias, y es <b>más complejo</b> que en un sistema centralizado. II es correcta: basta un sitio que tenga una réplica de r."
+  },
+  "quorum-peso": {
+   "tema": 7,
+   "apunte": "Bloqueos",
+   "enunciado": "En el contexto de las bases de datos distribuidas, y más concretamente en el de los protocolos de bloqueo, ¿cuál de las siguientes opciones asigna un peso no negativo a cada sitio?",
+   "opciones": [
+    "Protocolo de consenso de quórum.",
+    "Protocolo de la mayoría.",
+    "Protocolo sesgado.",
+    "Ninguna de las restantes."
+   ],
+   "correcta": 0,
+   "explicacion": "El <b>consenso de quórum</b> da un peso a cada sitio y exige que las lecturas y las escrituras reúnan un peso mínimo. El de la mayoría cuenta todos los sitios por igual."
   }
  },
  "figuras": {
@@ -1433,6 +3135,28 @@
   "capCA": "<svg viewBox=\"0 0 420 260\" style=\"max-width:420px\" role=\"img\" aria-label=\"Nodos conectados. Se escribe A=10 en el nodo 1 con éxito y los dos nodos devuelven 10\"><ellipse cx=\"130\" cy=\"55\" rx=\"50\" ry=\"24\"/><ellipse cx=\"300\" cy=\"55\" rx=\"50\" ry=\"24\"/><text x=\"130\" y=\"60\" text-anchor=\"middle\">Nodo 1</text><text x=\"300\" y=\"60\" text-anchor=\"middle\">Nodo 2</text><text x=\"8\" y=\"17\" text-anchor=\"start\">Inicialmente A = 0</text><path d=\"M180 55 L250 55\"/><path d=\"M130 205 L130 81\"/><path d=\"M126.1 89.1 L130 81 L133.9 89.1\"/><path d=\"M300 79 L300 203\"/><path d=\"M303.9 194.9 L300 203 L296.1 194.9\"/><path d=\"M160 76 L290 205\"/><path d=\"M287.0 196.5 L290 205 L281.5 202.1\"/><text x=\"122\" y=\"130\" text-anchor=\"end\">(1)</text><text x=\"122\" y=\"150\" text-anchor=\"end\">Escribe(A = 10)</text><text x=\"122\" y=\"170\" text-anchor=\"end\">OK</text><text x=\"308\" y=\"130\" text-anchor=\"start\">(2)</text><text x=\"308\" y=\"150\" text-anchor=\"start\">Lee(A) = 10</text><text x=\"205\" y=\"150\" text-anchor=\"end\">(3)</text><text x=\"238\" y=\"190\" text-anchor=\"end\">Lee(A) = 10</text><text x=\"130\" y=\"225\" text-anchor=\"middle\">Cliente 1</text><text x=\"300\" y=\"225\" text-anchor=\"middle\">Cliente 2</text></svg>",
   "capCP": "<svg viewBox=\"0 0 420 260\" style=\"max-width:420px\" role=\"img\" aria-label=\"Red cortada entre dos nodos. La escritura de A=10 en el nodo 1 da error y los dos nodos devuelven 0\"><ellipse cx=\"130\" cy=\"55\" rx=\"50\" ry=\"24\"/><ellipse cx=\"300\" cy=\"55\" rx=\"50\" ry=\"24\"/><text x=\"130\" y=\"60\" text-anchor=\"middle\">Nodo 1</text><text x=\"300\" y=\"60\" text-anchor=\"middle\">Nodo 2</text><text x=\"8\" y=\"17\" text-anchor=\"start\">Inicialmente A = 0</text><path d=\"M180 55 L250 55\"/><path d=\"M205 75 L215 35\"/><path d=\"M217 75 L227 35\"/><path d=\"M130 205 L130 81\"/><path d=\"M126.1 89.1 L130 81 L133.9 89.1\"/><path d=\"M300 79 L300 203\"/><path d=\"M303.9 194.9 L300 203 L296.1 194.9\"/><path d=\"M160 76 L290 205\"/><path d=\"M287.0 196.5 L290 205 L281.5 202.1\"/><text x=\"122\" y=\"130\" text-anchor=\"end\">(1)</text><text x=\"122\" y=\"150\" text-anchor=\"end\">Escribe(A = 10)</text><text x=\"122\" y=\"170\" text-anchor=\"end\">ERROR</text><text x=\"308\" y=\"130\" text-anchor=\"start\">(2)</text><text x=\"308\" y=\"150\" text-anchor=\"start\">Lee(A) = 0</text><text x=\"205\" y=\"150\" text-anchor=\"end\">(3)</text><text x=\"238\" y=\"190\" text-anchor=\"end\">Lee(A) = 0</text><text x=\"130\" y=\"225\" text-anchor=\"middle\">Cliente 1</text><text x=\"300\" y=\"225\" text-anchor=\"middle\">Cliente 2</text></svg>",
   "fragV": "<table><tr><th>nombre-sucursal</th><th>nombre-cliente</th><th>id-tupla</th></tr><tr><td>Guadarrama</td><td>López</td><td>1</td></tr><tr><td>Guadarrama</td><td>Campanero</td><td>2</td></tr><tr><td>Cercedilla</td><td>Campanero</td><td>3</td></tr><tr><td>Cercedilla</td><td>Cámara</td><td>4</td></tr><tr><td>Guadarrama</td><td>Cámara</td><td>5</td></tr></table><small>depósito₁ = Π<sub>nombre-sucursal, nombre-cliente, id-tupla</sub>(info-empleado)</small><table><tr><th>número cuenta</th><th>saldo</th><th>id-tupla</th></tr><tr><td>C-305</td><td>500</td><td>1</td></tr><tr><td>C-226</td><td>336</td><td>2</td></tr><tr><td>C-177</td><td>205</td><td>3</td></tr><tr><td>C-402</td><td>10000</td><td>4</td></tr><tr><td>C-155</td><td>62</td><td>5</td></tr></table><small>depósito₂ = Π<sub>número-cuenta, saldo, id-tupla</sub>(info-empleado)</small>",
-  "fragH": "<table><tr><th>nombre-sucursal</th><th>número-cuenta</th><th>saldo</th></tr><tr><td>Guadarrama</td><td>C-305</td><td>500</td></tr><tr><td>Guadarrama</td><td>C-226</td><td>336</td></tr><tr><td>Guadarrama</td><td>C-155</td><td>62</td></tr></table><small>cuenta₁ = σ<sub>nombre-sucursal = \"Guadarrama\"</sub>(cuenta)</small><table><tr><th>nombre-sucursal</th><th>número-cuenta</th><th>saldo</th></tr><tr><td>Cercedilla</td><td>C-177</td><td>205</td></tr><tr><td>Cercedilla</td><td>C-402</td><td>10000</td></tr><tr><td>Cercedilla</td><td>C-408</td><td>1123</td></tr><tr><td>Cercedilla</td><td>C-639</td><td>750</td></tr></table><small>cuenta₂ = σ<sub>nombre-sucursal = \"Cercedilla\"</sub>(cuenta)</small>"
+  "fragH": "<table><tr><th>nombre-sucursal</th><th>número-cuenta</th><th>saldo</th></tr><tr><td>Guadarrama</td><td>C-305</td><td>500</td></tr><tr><td>Guadarrama</td><td>C-226</td><td>336</td></tr><tr><td>Guadarrama</td><td>C-155</td><td>62</td></tr></table><small>cuenta₁ = σ<sub>nombre-sucursal = \"Guadarrama\"</sub>(cuenta)</small><table><tr><th>nombre-sucursal</th><th>número-cuenta</th><th>saldo</th></tr><tr><td>Cercedilla</td><td>C-177</td><td>205</td></tr><tr><td>Cercedilla</td><td>C-402</td><td>10000</td></tr><tr><td>Cercedilla</td><td>C-408</td><td>1123</td></tr><tr><td>Cercedilla</td><td>C-639</td><td>750</td></tr></table><small>cuenta₂ = σ<sub>nombre-sucursal = \"Cercedilla\"</sub>(cuenta)</small>",
+  "p20a": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>3</td><td></td><td>leer(B)</td></tr><tr><td>4</td><td>leer(A)</td><td></td></tr><tr><td>6</td><td>escribir(B)</td><td></td></tr><tr><td>8</td><td></td><td>escribir(A)</td></tr><tr><td>10</td><td>escribir(A)</td><td></td></tr><tr><td>12</td><td></td><td>escribir(B)</td></tr><tr><td>14</td><td>comprometer</td><td></td></tr><tr><td>16</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p20b": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>leer(A)</td></tr><tr><td>3</td><td>escribir(A)</td><td></td></tr><tr><td>5</td><td>leer(A)</td><td></td></tr><tr><td>7</td><td>escribir(B)</td><td></td></tr><tr><td>9</td><td></td><td>leer(B)</td></tr><tr><td>11</td><td>comprometer</td><td></td></tr><tr><td>12</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22a": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>leer(B)</td></tr><tr><td>3</td><td>leer(C)</td><td></td></tr><tr><td>5</td><td></td><td>leer(A)</td></tr><tr><td>7</td><td>escribir(C)</td><td></td></tr><tr><td>9</td><td></td><td>escribir(A)</td></tr><tr><td>11</td><td></td><td>escribir(B)</td></tr><tr><td>13</td><td>leer(A)</td><td></td></tr><tr><td>15</td><td>escribir(C)</td><td></td></tr><tr><td>17</td><td></td><td>leer(B)</td></tr><tr><td>19</td><td>comprometer</td><td></td></tr><tr><td>21</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22b": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>1</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>3</td><td>escribir(B)</td><td></td><td></td></tr><tr><td>5</td><td></td><td>leer(C)</td><td></td></tr><tr><td>7</td><td></td><td></td><td>leer(A)</td></tr><tr><td>8</td><td></td><td>leer(C)</td><td></td></tr><tr><td>10</td><td></td><td>escribir(C)</td><td></td></tr><tr><td>12</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>14</td><td>leer(A)</td><td></td><td></td></tr><tr><td>16</td><td>comprometer</td><td></td><td></td></tr><tr><td>18</td><td></td><td>comprometer</td><td></td></tr><tr><td>20</td><td></td><td></td><td>escribir(A)</td></tr><tr><td>22</td><td></td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22c": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>leer(B)</td></tr><tr><td>3</td><td>leer(B)</td><td></td></tr><tr><td>5</td><td></td><td>leer(B)</td></tr><tr><td>7</td><td>leer(A)</td><td></td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>15</td><td>comprometer</td><td></td></tr><tr><td>11</td><td></td><td>leer(C)</td></tr><tr><td>17</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22d": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>leer(A)</td></tr><tr><td>3</td><td>escribir(C)</td><td></td></tr><tr><td>5</td><td>escribir(B)</td><td></td></tr><tr><td>7</td><td></td><td>leer(A)</td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>11</td><td></td><td>escribir(A)</td></tr><tr><td>13</td><td>leer(A)</td><td></td></tr><tr><td>15</td><td></td><td>leer(B)</td></tr><tr><td>17</td><td></td><td>escribir(B)</td></tr><tr><td>19</td><td>comprometer</td><td></td></tr><tr><td>21</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22e": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>leer(B)</td></tr><tr><td>3</td><td>escribir(B)</td><td></td></tr><tr><td>5</td><td></td><td>leer(B)</td></tr><tr><td>7</td><td>leer(A)</td><td></td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>15</td><td>comprometer</td><td></td></tr><tr><td>11</td><td></td><td>leer(C)</td></tr><tr><td>17</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p22f": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td>leer(A)</td><td></td></tr><tr><td>3</td><td></td><td>leer(C)</td></tr><tr><td>5</td><td></td><td>escribir(C)</td></tr><tr><td>7</td><td>leer(B)</td><td></td></tr><tr><td>9</td><td>leer(C)</td><td></td></tr><tr><td>11</td><td></td><td>escribir(A)</td></tr><tr><td>13</td><td>escribir(C)</td><td></td></tr><tr><td>15</td><td>escribir(A)</td><td></td></tr><tr><td>17</td><td>escribir(B)</td><td></td></tr><tr><td>19</td><td></td><td>escribir(B)</td></tr><tr><td>21</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p23a": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>1</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>3</td><td></td><td>leer(C)</td><td></td></tr><tr><td>4</td><td></td><td>leer(C)</td><td></td></tr><tr><td>6</td><td>escribir(B)</td><td></td><td></td></tr><tr><td>8</td><td>leer(A)</td><td></td><td></td></tr><tr><td>10</td><td></td><td>escribir(C)</td><td></td></tr><tr><td>12</td><td></td><td></td><td>escribir(D)</td></tr><tr><td>14</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>16</td><td>comprometer</td><td></td><td></td></tr><tr><td>18</td><td></td><td></td><td>leer(A)</td></tr><tr><td>20</td><td></td><td>comprometer</td><td></td></tr><tr><td>22</td><td></td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p23b": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>1</td><td>leer(A)</td><td></td><td></td></tr><tr><td>3</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>5</td><td>escribir(A)</td><td></td><td></td></tr><tr><td>7</td><td></td><td>leer(C)</td><td></td></tr><tr><td>9</td><td>comprometer</td><td></td><td></td></tr><tr><td>11</td><td></td><td></td><td>leer(A)</td></tr><tr><td>12</td><td></td><td>leer(C)</td><td></td></tr><tr><td>14</td><td></td><td>escribir(C)</td><td></td></tr><tr><td>16</td><td></td><td>comprometer</td><td></td></tr><tr><td>18</td><td></td><td></td><td>escribir(A)</td></tr><tr><td>20</td><td></td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p24a": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td>escribir(B)</td><td></td></tr><tr><td>3</td><td></td><td>leer(B)</td></tr><tr><td>5</td><td>leer(A)</td><td></td></tr><tr><td>7</td><td>escribir(A)</td><td></td></tr><tr><td>9</td><td></td><td>leer(A)</td></tr><tr><td>11</td><td></td><td>comprometer</td></tr><tr><td>13</td><td>comprometer</td><td></td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p24b": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>escribir(A)</td></tr><tr><td>3</td><td></td><td>escribir(A)</td></tr><tr><td>5</td><td>escribir(A)</td><td></td></tr><tr><td>7</td><td>escribir(B)</td><td></td></tr><tr><td>9</td><td>leer(A)</td><td></td></tr><tr><td>11</td><td></td><td>leer(A)</td></tr><tr><td>13</td><td>escribir(B)</td><td></td></tr><tr><td>15</td><td></td><td>leer(B)</td></tr><tr><td>17</td><td></td><td>escribir(B)</td></tr><tr><td>18</td><td>comprometer</td><td></td></tr><tr><td>20</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "p24c": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td>escribir(A)</td><td></td></tr><tr><td>3</td><td></td><td>escribir(A)</td></tr><tr><td>5</td><td></td><td>escribir(A)</td></tr><tr><td>7</td><td>leer(A)</td><td></td></tr><tr><td>9</td><td></td><td>leer(A)</td></tr><tr><td>11</td><td>escribir(A)</td><td></td></tr><tr><td>13</td><td>escribir(B)</td><td></td></tr><tr><td>15</td><td></td><td>escribir(B)</td></tr><tr><td>17</td><td></td><td>leer(B)</td></tr><tr><td>18</td><td>comprometer</td><td></td></tr><tr><td>20</td><td></td><td>comprometer</td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "m23": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>1</td><td>leer(Q)</td><td></td><td></td></tr><tr><td>2</td><td>escribir(Q)</td><td></td><td></td></tr><tr><td>3</td><td></td><td>leer(Q)</td><td></td></tr><tr><td>4</td><td></td><td>escribir(Q)</td><td></td></tr><tr><td>5</td><td>leer(Q)</td><td></td><td></td></tr><tr><td>6</td><td>escribir(Q)</td><td></td><td></td></tr><tr><td>7</td><td></td><td>escribir(Q)</td><td></td></tr><tr><td>8</td><td></td><td></td><td>leer(Q)</td></tr><tr><td>9</td><td></td><td></td><td>escribir(Q)</td></tr></table>",
+  "gEsc": "<table class=\"plan\"><tr><th>Paso</th><th>T1</th></tr><tr><td>2</td><td>bloquear-IX(BD)</td></tr><tr><td>4</td><td>bloquear-IX(Z1)</td></tr><tr><td>6</td><td>bloquear-X(A1)</td></tr></table><svg viewBox=\"0 0 340 250\" style=\"max-width:340px\" role=\"img\" aria-label=\"Jerarquía: BD contiene Z1 y Z2; Z1 contiene A1, A2 y A3; A1 contiene R11 y R12; A2 contiene R21; A3 contiene R31\"><path d=\"M210 25 L150 85\"/><path d=\"M210 25 L290 85\"/><path d=\"M150 85 L75 150\"/><path d=\"M150 85 L170 150\"/><path d=\"M150 85 L255 150\"/><path d=\"M75 150 L35 215\"/><path d=\"M75 150 L100 215\"/><path d=\"M170 150 L175 215\"/><path d=\"M255 150 L265 215\"/><ellipse cx=\"210\" cy=\"25\" rx=\"23\" ry=\"16\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\">BD</text><ellipse cx=\"150\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"150\" y=\"90\" text-anchor=\"middle\">Z1</text><ellipse cx=\"290\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"290\" y=\"90\" text-anchor=\"middle\">Z2</text><ellipse cx=\"75\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\">A1</text><ellipse cx=\"170\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"170\" y=\"155\" text-anchor=\"middle\">A2</text><ellipse cx=\"255\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"255\" y=\"155\" text-anchor=\"middle\">A3</text><ellipse cx=\"35\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"35\" y=\"220\" text-anchor=\"middle\">R11</text><ellipse cx=\"100\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"100\" y=\"220\" text-anchor=\"middle\">R12</text><ellipse cx=\"175\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"175\" y=\"220\" text-anchor=\"middle\">R21</text><ellipse cx=\"265\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"265\" y=\"220\" text-anchor=\"middle\">R31</text></svg>",
+  "gLee": "<table class=\"plan\"><tr><th>Paso</th><th>T1</th></tr><tr><td>2</td><td>bloquear-C(A1)</td></tr><tr><td>4</td><td>bloquear-C(R11)</td></tr><tr><td>6</td><td>bloquear-C(R12)</td></tr></table><svg viewBox=\"0 0 340 250\" style=\"max-width:340px\" role=\"img\" aria-label=\"Jerarquía: BD contiene Z1 y Z2; Z1 contiene A1, A2 y A3; A1 contiene R11 y R12; A2 contiene R21; A3 contiene R31\"><path d=\"M210 25 L150 85\"/><path d=\"M210 25 L290 85\"/><path d=\"M150 85 L75 150\"/><path d=\"M150 85 L170 150\"/><path d=\"M150 85 L255 150\"/><path d=\"M75 150 L35 215\"/><path d=\"M75 150 L100 215\"/><path d=\"M170 150 L175 215\"/><path d=\"M255 150 L265 215\"/><ellipse cx=\"210\" cy=\"25\" rx=\"23\" ry=\"16\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\">BD</text><ellipse cx=\"150\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"150\" y=\"90\" text-anchor=\"middle\">Z1</text><ellipse cx=\"290\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"290\" y=\"90\" text-anchor=\"middle\">Z2</text><ellipse cx=\"75\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\">A1</text><ellipse cx=\"170\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"170\" y=\"155\" text-anchor=\"middle\">A2</text><ellipse cx=\"255\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"255\" y=\"155\" text-anchor=\"middle\">A3</text><ellipse cx=\"35\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"35\" y=\"220\" text-anchor=\"middle\">R11</text><ellipse cx=\"100\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"100\" y=\"220\" text-anchor=\"middle\">R12</text><ellipse cx=\"175\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"175\" y=\"220\" text-anchor=\"middle\">R21</text><ellipse cx=\"265\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"265\" y=\"220\" text-anchor=\"middle\">R31</text></svg>",
+  "gMal": "<table class=\"plan\"><tr><th>Paso</th><th>T1</th></tr><tr><td>2</td><td>bloquear-IX(A1)</td></tr><tr><td>4</td><td>bloquear-IX(Z1)</td></tr><tr><td>6</td><td>bloquear-X(BD)</td></tr></table><svg viewBox=\"0 0 340 250\" style=\"max-width:340px\" role=\"img\" aria-label=\"Jerarquía: BD contiene Z1 y Z2; Z1 contiene A1, A2 y A3; A1 contiene R11 y R12; A2 contiene R21; A3 contiene R31\"><path d=\"M210 25 L150 85\"/><path d=\"M210 25 L290 85\"/><path d=\"M150 85 L75 150\"/><path d=\"M150 85 L170 150\"/><path d=\"M150 85 L255 150\"/><path d=\"M75 150 L35 215\"/><path d=\"M75 150 L100 215\"/><path d=\"M170 150 L175 215\"/><path d=\"M255 150 L265 215\"/><ellipse cx=\"210\" cy=\"25\" rx=\"23\" ry=\"16\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\">BD</text><ellipse cx=\"150\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"150\" y=\"90\" text-anchor=\"middle\">Z1</text><ellipse cx=\"290\" cy=\"85\" rx=\"23\" ry=\"16\"/><text x=\"290\" y=\"90\" text-anchor=\"middle\">Z2</text><ellipse cx=\"75\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\">A1</text><ellipse cx=\"170\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"170\" y=\"155\" text-anchor=\"middle\">A2</text><ellipse cx=\"255\" cy=\"150\" rx=\"23\" ry=\"16\"/><text x=\"255\" y=\"155\" text-anchor=\"middle\">A3</text><ellipse cx=\"35\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"35\" y=\"220\" text-anchor=\"middle\">R11</text><ellipse cx=\"100\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"100\" y=\"220\" text-anchor=\"middle\">R12</text><ellipse cx=\"175\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"175\" y=\"220\" text-anchor=\"middle\">R21</text><ellipse cx=\"265\" cy=\"215\" rx=\"23\" ry=\"16\"/><text x=\"265\" y=\"220\" text-anchor=\"middle\">R31</text></svg>",
+  "g22": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td></td><td>bloquear-C(D)</td></tr><tr><td>3</td><td>bloquear-X(C)</td><td></td></tr><tr><td>5</td><td>leer(C)</td><td></td></tr><tr><td>7</td><td></td><td>leer(D)</td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>11</td><td></td><td>desbloquear(D)</td></tr><tr><td>13</td><td>bloquear-X(B)</td><td></td></tr><tr><td>15</td><td>bloquear-C(A)</td><td></td></tr><tr><td>17</td><td>leer(A)</td><td></td></tr><tr><td>19</td><td>escribir(B)</td><td></td></tr><tr><td>21</td><td></td><td>bloquear-X(E)</td></tr><tr><td>23</td><td></td><td>escribir(E)</td></tr><tr><td>25</td><td></td><td>desbloquear(E)</td></tr><tr><td>27</td><td>desbloquear(B)</td><td></td></tr><tr><td>29</td><td>desbloquear(A)</td><td></td></tr><tr><td>31</td><td></td><td>comprometer</td></tr><tr><td>33</td><td>comprometer</td><td></td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "g23": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td>bloquear-X(C)</td><td></td></tr><tr><td>3</td><td>bloquear-C(A)</td><td></td></tr><tr><td>5</td><td>leer(A)</td><td></td></tr><tr><td>7</td><td>bloquear-C(B)</td><td></td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>11</td><td>desbloquear(C)</td><td></td></tr><tr><td>13</td><td>leer(B)</td><td></td></tr><tr><td>15</td><td>desbloquear(B)</td><td></td></tr><tr><td>17</td><td></td><td>bloquear-X(D)</td></tr><tr><td>21</td><td></td><td>escribir(D)</td></tr><tr><td>23</td><td></td><td>desbloquear(D)</td></tr><tr><td>25</td><td></td><td>comprometer</td></tr><tr><td>27</td><td>comprometer</td><td></td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "g24": "<table class=\"plan\"><tr><th>Línea</th><th>T1</th><th>T2</th></tr><tr><td>1</td><td>bloquear-X(C)</td><td></td></tr><tr><td>3</td><td>bloquear-C(A)</td><td></td></tr><tr><td>5</td><td>leer(A)</td><td></td></tr><tr><td>7</td><td>bloquear-C(B)</td><td></td></tr><tr><td>9</td><td>escribir(C)</td><td></td></tr><tr><td>11</td><td>leer(B)</td><td></td></tr><tr><td>13</td><td>desbloquear(B)</td><td></td></tr><tr><td>15</td><td>desbloquear(C)</td><td></td></tr><tr><td>17</td><td></td><td>bloquear-X(D)</td></tr><tr><td>21</td><td></td><td>escribir(D)</td></tr><tr><td>23</td><td></td><td>desbloquear(D)</td></tr><tr><td>25</td><td></td><td>comprometer</td></tr><tr><td>27</td><td>comprometer</td><td></td></tr></table><small>Las líneas que no aparecen están vacías.</small>",
+  "amplEjes": "<svg viewBox=\"0 0 360 200\" style=\"max-width:360px\" role=\"img\" aria-label=\"Gráfica con dos curvas: ampliabilidad lineal, horizontal, y ampliabilidad sublineal, descendente. El eje vertical es el concepto 1 y el horizontal el concepto 2\"><path d=\"M75 170 L75 20\"/><path d=\"M71.1 28.1 L75 20 L78.9 28.1\"/><path d=\"M75 170 L345 170\"/><path d=\"M336.9 166.1 L345 170 L336.9 173.9\"/><path d=\"M90 60 L290 60\"/><path d=\"M90 60 Q200 58 290 140\"/><text x=\"4\" y=\"100\" text-anchor=\"start\">Concepto 1</text><text x=\"345\" y=\"190\" text-anchor=\"end\">Concepto 2</text><text x=\"330\" y=\"50\" text-anchor=\"end\">Ampliabilidad lineal</text><text x=\"235\" y=\"135\" text-anchor=\"end\">Ampliabilidad sublineal</text></svg>",
+  "red": "<svg viewBox=\"0 0 480 270\" style=\"max-width:480px\" role=\"img\" aria-label=\"Dos segmentos de red unidos por una pasarela. Arriba, un servidor de aplicaciones y tres estaciones de trabajo; abajo, un portátil y un servidor de archivos\"><path d=\"M10 75 L470 75\"/><path d=\"M10 195 L470 195\"/><rect x=\"10\" y=\"8\" width=\"106\" height=\"40\" rx=\"5\"/><text x=\"63.0\" y=\"25.5\" text-anchor=\"middle\">Servidor de</text><text x=\"63.0\" y=\"40.5\" text-anchor=\"middle\">aplicaciones</text><path d=\"M63 48 L63 75\"/><rect x=\"128\" y=\"8\" width=\"106\" height=\"40\" rx=\"5\"/><text x=\"181.0\" y=\"25.5\" text-anchor=\"middle\">Estación de</text><text x=\"181.0\" y=\"40.5\" text-anchor=\"middle\">trabajo</text><path d=\"M181 48 L181 75\"/><rect x=\"246\" y=\"8\" width=\"106\" height=\"40\" rx=\"5\"/><text x=\"299.0\" y=\"25.5\" text-anchor=\"middle\">Estación de</text><text x=\"299.0\" y=\"40.5\" text-anchor=\"middle\">trabajo</text><path d=\"M299 48 L299 75\"/><rect x=\"364\" y=\"8\" width=\"106\" height=\"40\" rx=\"5\"/><text x=\"417.0\" y=\"25.5\" text-anchor=\"middle\">Estación de</text><text x=\"417.0\" y=\"40.5\" text-anchor=\"middle\">trabajo</text><path d=\"M417 48 L417 75\"/><path d=\"M240 75 L240 115\"/><rect x=\"185\" y=\"115\" width=\"110\" height=\"40\" rx=\"5\"/><text x=\"240.0\" y=\"140.0\" text-anchor=\"middle\">Pasarela</text><path d=\"M240 155 L240 195\"/><rect x=\"95\" y=\"220\" width=\"110\" height=\"40\" rx=\"5\"/><text x=\"150.0\" y=\"245.0\" text-anchor=\"middle\">Portátil</text><path d=\"M150 195 L150 220\"/><rect x=\"275\" y=\"220\" width=\"110\" height=\"40\" rx=\"5\"/><text x=\"330.0\" y=\"237.5\" text-anchor=\"middle\">Servidor de</text><text x=\"330.0\" y=\"252.5\" text-anchor=\"middle\">archivos</text><path d=\"M330 195 L330 220\"/></svg>"
  }
 }
