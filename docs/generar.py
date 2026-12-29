@@ -46,4 +46,5 @@ def enlaces(l): return ''.join(f'<a href="#{p}">{t}</a>' for p, t in l)
 lista = f'<h2>{g1}</h2>{enlaces(l1)}<details><summary>{g2}</summary>{enlaces(l2)}</details>'
 plantilla = (Path(__file__).parent / 'plantilla.html').read_text(encoding='utf8')
 (Path(__file__).parent / 'index.html').write_text(plantilla.replace('@@MENU@@', lista).replace('@@PAGINAS@@', '\n'.join(pags)), encoding='utf8')
+(Path(__file__).parent / 'clinica.sql').write_bytes((RAIZ / 'clinica.sql').read_bytes())  # enlazado desde los apuntes
 print(len(pags), 'páginas')
