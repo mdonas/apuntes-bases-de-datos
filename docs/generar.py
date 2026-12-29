@@ -40,7 +40,10 @@ for i, f in enumerate(archivos):
     if i < len(archivos) - 1: nav += f'<a class="sig" href="#{ids[archivos[i+1].name]}">Siguiente →</a>'
     pags.append(f'<article id="{pid}" data-t="{html.escape(titulo)}"><details class="indice"><summary>En esta página</summary>{ind}</details>{cuerpo}<nav class="pie">{nav}</nav></article>')
 
-lista = ''.join(f'<h2>{g}</h2>' + ''.join(f'<a href="#{p}">{t}</a>' for p, t in l) for g, l in menu.items())
+def enlaces(l): return ''.join(f'<a href="#{p}">{t}</a>' for p, t in l)
+(g1, l1), (g2, l2) = menu.items()
+# El segundo grupo va plegado; se abre solo al visitar una de sus páginas
+lista = f'<h2>{g1}</h2>{enlaces(l1)}<details><summary>{g2}</summary>{enlaces(l2)}</details>'
 plantilla = (Path(__file__).parent / 'plantilla.html').read_text(encoding='utf8')
 (Path(__file__).parent / 'index.html').write_text(plantilla.replace('@@MENU@@', lista).replace('@@PAGINAS@@', '\n'.join(pags)), encoding='utf8')
 print(len(pags), 'páginas')
