@@ -118,7 +118,9 @@ El caso 4 es el **problema del bloqueo**, el gran defecto de C2F.
 
 ### Compromiso de tres fases (C3F)
 
-Añade una fase en la que el coordinador comunica la decisión provisional a al menos *k* sitios antes de comprometer. Si cae, los demás eligen otro coordinador, que pregunta qué se sabía: si alguien conocía la intención de comprometer, sigue adelante; si no, aborta. Evita el bloqueo si no hay división de la red y fallan menos de *k* sitios, pero es más costoso y **apenas se usa**.
+Añade una fase en la que el coordinador comunica la decisión provisional a al menos *k* sitios antes de comprometer. Si cae, los demás eligen otro coordinador, que pregunta qué se sabía: si alguien conocía la intención de comprometer, sigue adelante; si no, aborta. Evita el bloqueo si no hay división de la red y no fallan más de *k* sitios, un número fijado de antemano, pero es más costoso y **apenas se usa**.
+
+**Cuidado con las divisiones de la red:** pueden parecer un fallo de más de *k* sitios y provocar un bloqueo. Y si el protocolo no se implementa bien, una parte podría comprometer la transacción y la otra abortarla.
 
 ### Mensajería persistente
 

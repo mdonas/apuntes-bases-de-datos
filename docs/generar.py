@@ -61,7 +61,7 @@ for t in range(1, 9):
 dudas = sum('duda' in p for p in preg.values())
 pags.insert(0, f"""<article id="examenes" data-t="Exámenes"><h1>Exámenes</h1><div id="ex-info">
 <p>Banco de {len(preg)} preguntas de los exámenes de 2025 y 2026. Cada acierto suma 0,5, cada fallo resta 0,2 y en blanco no resta.</p>
-<blockquote><p><b>Las respuestas no son oficiales.</b> Los exámenes no traen soluciones: las ha resuelto Claude con los apuntes. Hay {dudas} marcadas como discutibles; ante la duda, pregunta al equipo docente.</p></blockquote></div>
+<blockquote><p><b>Las respuestas no son oficiales.</b> Los exámenes no traen soluciones: las ha resuelto Claude con los apuntes y el libro. Hay {dudas} marcadas como discutibles; ante la duda, pregunta al equipo docente.</p></blockquote></div>
 <div id="ex"></div>
 <details><summary>Qué cae en cada examen</summary><div class="tabla"><table><tr><th>Preguntas por tema</th>{cab_t}<th>Total</th></tr>{filas}</table></div>
 <p>{sum(v > 1 for v in veces.values())} de las {len(preg)} preguntas han salido en más de una convocatoria.</p></details></article>""")

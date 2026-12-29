@@ -297,7 +297,7 @@
    ],
    "correcta": 1,
    "explicacion": "Las copias del mismo dato no coinciden, así que la base de datos ha quedado en un estado <b>inconsistente</b>.",
-   "duda": "En rigor, que las copias coincidan es la consistencia del teorema CAP, no la C de ACID. Aun así, de las cuatro opciones es la que encaja con lo que describe el enunciado."
+   "duda": "En el libro, la C de ACID es que una transacción aislada conserve la consistencia de la base (14.1, p. 312); que las copias coincidan es la consistencia del teorema CAP (19.6.6, p. 420). Aun así, de las cuatro opciones es la que encaja con lo que describe el enunciado."
   },
   "acid-durabilidad": {
    "tema": 3,
@@ -560,7 +560,7 @@
    "correcta": 3,
    "explicacion": "A está bloqueado en modo <b>compartido</b> y se lee en la línea 5. En grado dos un bloqueo compartido se puede soltar en cualquier momento, así que las tres posiciones valen.",
    "figura": "p7",
-   "duda": "La tabla tiene una anomalía: T2 suelta el bloqueo exclusivo de C (15) antes de comprometer (17), y eso ya incumple el grado dos. No hay opción «ninguna», así que d es la única respuesta razonable. En el examen convendría explicarlo en hoja aparte."
+   "duda": "La tabla tiene una anomalía: T2 suelta el bloqueo exclusivo de C (15) antes de comprometer (17), y el libro lo prohíbe en el grado dos (15.9.1, p. 345). No hay opción «ninguna», así que d es la única respuesta razonable. En el examen convendría explicarlo en hoja aparte."
   },
   "granularidad-1": {
    "tema": 4,
@@ -575,7 +575,7 @@
    "correcta": 0,
    "explicacion": "Leer toda Z1 y escribir algunos de sus registros es el caso típico de <b>IXC</b>: compartido más intención exclusiva. Con IX (b) no se podría leer la zona entera, y con IC (c) no se podrían pedir bloqueos X debajo. Los bloqueos se piden de la raíz a las hojas.",
    "figura": "arbolA",
-   "duda": "La opción a permite las operaciones, pero bloquea de más: bastaría IX en la base de datos, IXC en Z1, IX en Aa y Ab, y X en los registros. Si «necesarios» se lee como «los mínimos», la respuesta sería d."
+   "duda": "Con las reglas del libro (15.3, p. 336) la opción a es válida, pero bloquea de más: bastaría IX en la base de datos, IXC en Z1, IX en Aa y Ab, y X en los registros. Si «necesarios» se lee como «los mínimos», la respuesta sería d. El libro no trae este caso exacto."
   },
   "granularidad-2": {
    "tema": 4,
@@ -602,8 +602,7 @@
     "I. Falsa. II. Falsa."
    ],
    "correcta": 0,
-   "explicacion": "Cada esquema premia a quien llega primero a una cosa distinta. Primera <b>actualización</b>: T1 escribió antes, gana T1 y T2 aborta. Primer <b>compromiso</b>: T2 llega antes a comprometer, gana T2 y T1 aborta.",
-   "duda": "En rigor, con «la primera actualización gana» T2 espera el bloqueo de T1 y solo aborta si T1 compromete; si T1 abortara, T2 podría seguir. La pregunta da por hecho que T1 termina bien."
+   "explicacion": "Cada esquema premia a quien llega primero a una cosa distinta. Primera <b>actualización</b>: T1 escribió antes, gana T1 y T2 aborta. Primer <b>compromiso</b>: T2 llega antes a comprometer, gana T2 y T1 aborta. Según el libro (15.7.1, p. 342), quien intenta actualizar después aborta, salvo que la primera aborte por otro motivo; y la comprobación del primer compromiso se hace al llegar a parcialmente comprometida."
   },
   "2pl-estricto": {
    "tema": 4,
@@ -617,7 +616,7 @@
    ],
    "correcta": 1,
    "explicacion": "El <b>estricto</b> mantiene los bloqueos exclusivos hasta el compromiso, así que nadie lee datos sin comprometer. El de dos fases básico garantiza la secuencialidad, pero no evita las cascadas.",
-   "duda": "El protocolo basado en validación también evita las cascadas, porque solo escribe en la base de datos tras validar. La respuesta clásica a esta pregunta es el bloqueo estricto de dos fases."
+   "duda": "El libro también dice que el esquema de validación evita las cascadas (15.5, p. 340), así que c podría defenderse. Se elige b porque el bloqueo estricto se presenta precisamente como la solución a las cascadas del bloqueo de dos fases (15.1.3, p. 330)."
   },
   "validacion": {
    "tema": 4,
@@ -948,8 +947,7 @@
     "I. Falsa. II. Falsa."
    ],
    "correcta": 2,
-   "explicacion": "I es falsa: el límite no es 2, sino <b>k</b>, un parámetro que se elige. II es correcta: con una división de la red, una parte podría comprometer y la otra abortar. Compárala con la versión que dice «más de k sitios», donde I sí es correcta.",
-   "duda": "Es la diferencia más probable entre las dos versiones de la pregunta, pero el examen no trae soluciones que lo confirmen."
+   "explicacion": "I es falsa: el límite no es 2, sino <b>k</b>, un parámetro que se elige. II es correcta: con una división de la red, una parte podría comprometer y la otra abortar. Compárala con la versión que dice «más de k sitios», donde I sí es correcta. El libro lo dice así: k es un número fijado de antemano (19.4.2, p. 413)."
   },
   "2pc": {
    "tema": 7,
@@ -1095,7 +1093,7 @@
    ],
    "correcta": 2,
    "explicacion": "Con <i>sharding</i> cada dato está en un solo nodo: si cae, esa parte deja de estar disponible. La replicación maestro-esclavo guarda <b>copias</b>: si cae el maestro, se puede seguir leyendo de los esclavos o ascender a uno.",
-   "duda": "Se podría alegar que con <i>sharding</i> un fallo solo afecta a una parte de los datos. La lectura habitual es que por sí solo no mejora la tolerancia a fallos."
+   "duda": "El libro no trata el <i>sharding</i> con ese nombre, pero atribuye la mejora de disponibilidad a la réplica, no a la fragmentación (19.2, p. 408). Se podría alegar que con <i>sharding</i> un fallo solo afecta a una parte de los datos. Compruébalo en el material del curso."
   },
   "clave-valor": {
    "tema": 8,
@@ -1122,7 +1120,7 @@
    ],
    "correcta": 2,
    "explicacion": "Los <b>árboles B</b> tienen muchos hijos por nodo y poca altura, así que necesitan pocos accesos a disco. Es lo que usa, por ejemplo, MongoDB.",
-   "duda": "No todas usan árboles B: Cassandra, por ejemplo, usa árboles LSM. Los apuntes no tratan este punto; compruébalo en el material del curso."
+   "duda": "El tema 8 no sale del libro, así que no se puede confirmar con él. No todas las bases NoSQL usan árboles B: Cassandra, por ejemplo, usa árboles LSM. Compruébalo en el material del curso."
   },
   "grafos": {
    "tema": 8,
@@ -1312,9 +1310,8 @@
     "Ninguna de las restantes."
    ],
    "correcta": 2,
-   "explicacion": "r1 ocupa 3000 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(3000/3)⌉ = ⌈9,97⌉ = <b>10</b>.",
-   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 45000 tuplas, y en cada bloque caben como máximo 11 tuplas de r1 o 50 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones.",
-   "duda": "La fórmula cuenta los pasos de mezcla. Si se sumara la creación de las secuencias iniciales serían 11, que no está entre las opciones, y la respuesta sería d."
+   "explicacion": "r1 ocupa 3000 bloques. Pasos de mezcla: ⌈log<sub>M−1</sub>(b<sub>r</sub>/M)⌉ = ⌈log<sub>2</sub>(3000/3)⌉ = ⌈9,97⌉ = <b>10</b>. Es la fórmula del libro para los ciclos de mezcla (12.4.2, p. 273); la creación de las secuencias iniciales se cuenta aparte.",
+   "contexto": "<b>Enunciado 1.</b> Dadas las relaciones r1(A, B, C) y r2(C, D, E): r1 tiene 33000 tuplas, r2 tiene 45000 tuplas, y en cada bloque caben como máximo 11 tuplas de r1 o 50 tuplas de r2. El tamaño de memoria M es menor que la menor de las relaciones."
   },
   "proyeccion": {
    "tema": 2,
