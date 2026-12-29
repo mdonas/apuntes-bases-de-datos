@@ -5,7 +5,7 @@
 
 **La idea en una frase:** cómo usar SQL desde un programa, cómo meter lógica dentro de la base (funciones y disparadores) y cómo hacer consultas que van más allá del `group by`: recursivas, de clasificación, con ventanas y OLAP.
 
-Datos de ejemplo: los de [clinica.sql](clinica.sql), descritos en el [tema 3](03-introduccion-sql.md). He comprobado con SQLite las consultas de 5.4 y 5.5; el resto (funciones, el disparador tal como está escrito, `cube`) usa sintaxis estándar que SQLite no admite. Las secciones 5.4, 5.5 y 5.6 están marcadas en el libro como avanzadas (\*\*).
+Datos de ejemplo: los de [clinica.sql](clinica.sql), descritos en el [capítulo 3](03-introduccion-sql.md). He comprobado con SQLite las consultas de 5.4 y 5.5; el resto (funciones, el disparador tal como está escrito, `cube`) usa sintaxis estándar que SQLite no admite. Las secciones 5.4, 5.5 y 5.6 están marcadas en el libro como avanzadas (\*\*).
 
 ## 5.1 SQL desde un programa (p. 90)
 

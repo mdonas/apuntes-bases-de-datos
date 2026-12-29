@@ -4310,7 +4310,7 @@ where mascota.id_dueno = dueno.id_dueno
 Las páginas entre paréntesis son las del visor de Ingebook (página impresa + 19).</p>
 </blockquote>
 <p><strong>La idea en una frase:</strong> todo se guarda en tablas, las claves identifican y conectan las filas, y consultar consiste en transformar unas tablas en otras.</p>
-<p>Sigo con la <strong>clínica veterinaria</strong> del tema 1:</p>
+<p>Sigo con la <strong>clínica veterinaria</strong> del capítulo 1:</p>
 <p><strong>dueno</strong></p>
 <div class="tabla"><table>
 <thead>
@@ -4586,13 +4586,13 @@ mascota (id_mascota, nombre_m, especie, peso, id_dueno)
 | id_dueno     |----+
 +--------------+          * clave primaria
 </code></pre>
-<p>No muestran otras restricciones de integridad referencial. Tampoco son diagramas E-R, que se ven en el tema 7.</p>
+<p>No muestran otras restricciones de integridad referencial. Tampoco son diagramas E-R, que se ven en el capítulo 7.</p>
 <h2 id="02-modelo-relacional--2-5-lenguajes-de-consulta-p-42">2.5 Lenguajes de consulta (p. 42)</h2>
 <ul>
 <li><strong>Procedimentales:</strong> indicas los pasos. Ejemplo: <strong>álgebra relacional</strong>.</li>
 <li><strong>No procedimentales:</strong> describes el resultado. Ejemplos: <strong>cálculo relacional de tuplas</strong> y <strong>de dominios</strong>.</li>
 </ul>
-<p>Son lenguajes «puros»: teóricos y concisos. Los comerciales, como SQL, mezclan ambos enfoques y añaden comodidades. Se detallan en el tema 6.</p>
+<p>Son lenguajes «puros»: teóricos y concisos. Los comerciales, como SQL, mezclan ambos enfoques y añaden comodidades. Se detallan en el capítulo 6.</p>
 <h2 id="02-modelo-relacional--2-6-operaciones-relacionales-p-42">2.6 Operaciones relacionales (p. 42)</h2>
 <p><strong>Propiedad fundamental:</strong> reciben una o dos relaciones y <strong>devuelven otra relación</strong>. Por eso se pueden encadenar, igual que en (3 + 2) × 4.</p>
 <div class="tabla"><table>
@@ -5379,7 +5379,7 @@ where sueldo &gt;= all (select sueldo from veterinario);
 Las páginas entre paréntesis son las del visor de Ingebook (página impresa + 19).</p>
 </blockquote>
 <p><strong>La idea en una frase:</strong> aquí SQL deja de ser solo consultar; aprendes a no perder filas al unir tablas, a crear tablas «virtuales», a proteger la coherencia de los datos y a decidir quién puede tocarlos.</p>
-<p>Datos de ejemplo: los de <a href="clinica.sql">clinica.sql</a>, descritos en el <a href="#03-introduccion-sql">tema 3</a>. SQLite no admite <code>grant</code>, los roles, los asertos ni <code>with check option</code>, así que esos ejemplos no están ejecutados. Recuerda dos detalles: <strong>Sara no tiene mascotas</strong> y <strong>Lola no tiene citas</strong>.</p>
+<p>Datos de ejemplo: los de <a href="clinica.sql">clinica.sql</a>, descritos en el <a href="#03-introduccion-sql">capítulo 3</a>. SQLite no admite <code>grant</code>, los roles, los asertos ni <code>with check option</code>, así que esos ejemplos no están ejecutados. Recuerda dos detalles: <strong>Sara no tiene mascotas</strong> y <strong>Lola no tiene citas</strong>.</p>
 <h2 id="04-sql-intermedio--4-1-reuniones-p-70">4.1 Reuniones (p. 70)</h2>
 <h3 id="04-sql-intermedio--condicion-con-on">Condición con <code>on</code></h3>
 <p><code>on</code> admite cualquier condición, no solo la igualdad de columnas con el mismo nombre:</p>
@@ -5636,7 +5636,7 @@ commit;
                 having count(*) &gt; 20));
 </code></pre>
 <p>Como SQL no tiene «para todo», se escribe «no existe ninguno que lo incumpla».</p>
-<p><strong>En la práctica casi ningún sistema los admite</strong>, porque habría que comprobarlos en cada cambio. Se sustituyen por disparadores (tema 5).</p>
+<p><strong>En la práctica casi ningún sistema los admite</strong>, porque habría que comprobarlos en cada cambio. Se sustituyen por disparadores (capítulo 5).</p>
 <h2 id="04-sql-intermedio--4-5-tipos-y-esquemas-p-80">4.5 Tipos y esquemas (p. 80)</h2>
 <h3 id="04-sql-intermedio--fecha-y-hora">Fecha y hora</h3>
 <div class="tabla"><table>
@@ -5808,7 +5808,7 @@ group by v.id_vet, v.nombre;
 Las páginas entre paréntesis son las del visor de Ingebook (página impresa + 19).</p>
 </blockquote>
 <p><strong>La idea en una frase:</strong> cómo usar SQL desde un programa, cómo meter lógica dentro de la base (funciones y disparadores) y cómo hacer consultas que van más allá del <code>group by</code>: recursivas, de clasificación, con ventanas y OLAP.</p>
-<p>Datos de ejemplo: los de <a href="clinica.sql">clinica.sql</a>, descritos en el <a href="#03-introduccion-sql">tema 3</a>. He comprobado con SQLite las consultas de 5.4 y 5.5; el resto (funciones, el disparador tal como está escrito, <code>cube</code>) usa sintaxis estándar que SQLite no admite. Las secciones 5.4, 5.5 y 5.6 están marcadas en el libro como avanzadas (**).</p>
+<p>Datos de ejemplo: los de <a href="clinica.sql">clinica.sql</a>, descritos en el <a href="#03-introduccion-sql">capítulo 3</a>. He comprobado con SQLite las consultas de 5.4 y 5.5; el resto (funciones, el disparador tal como está escrito, <code>cube</code>) usa sintaxis estándar que SQLite no admite. Las secciones 5.4, 5.5 y 5.6 están marcadas en el libro como avanzadas (**).</p>
 <h2 id="05-sql-avanzado--5-1-sql-desde-un-programa-p-90">5.1 SQL desde un programa (p. 90)</h2>
 <p>Hace falta otro lenguaje porque SQL no lo calcula todo y no sabe mostrar pantallas ni imprimir informes.</p>
 <div class="tabla"><table>
@@ -6425,7 +6425,7 @@ Las páginas entre paréntesis son las del visor de Ingebook (página impresa + 
 </tr>
 </tbody>
 </table></div>
-<p>Datos de ejemplo: los del <a href="#03-introduccion-sql">tema 3</a>. Abreviaré <code>veterinario(id_vet, nombre, area, sueldo)</code>, <code>mascota(id_mascota, nombre_m, especie, peso, id_dueno)</code>, <code>dueno(id_dueno, nombre, ciudad)</code> y <code>cita(id_mascota, fecha, hora, id_vet, motivo, precio)</code>.</p>
+<p>Datos de ejemplo: los del <a href="#03-introduccion-sql">capítulo 3</a>. Abreviaré <code>veterinario(id_vet, nombre, area, sueldo)</code>, <code>mascota(id_mascota, nombre_m, especie, peso, id_dueno)</code>, <code>dueno(id_dueno, nombre, ciudad)</code> y <code>cita(id_mascota, fecha, hora, id_vet, motivo, precio)</code>.</p>
 <h2 id="06-lenguajes-formales--6-1-algebra-relacional-p-116">6.1 Álgebra relacional (p. 116)</h2>
 <h3 id="06-lenguajes-formales--las-seis-operaciones-fundamentales">Las seis operaciones fundamentales</h3>
 <div class="tabla"><table>
@@ -6938,7 +6938,7 @@ Las páginas entre paréntesis son las del visor de Ingebook (página impresa + 
 </ul>
 <p>La cardinalidad fija el <strong>máximo</strong> y la participación, el <strong>mínimo</strong>.</p>
 <h3 id="07-modelo-entidad-relacion--claves">Claves</h3>
-<p>Para entidades, igual que en el tema 2: superclave, candidata y primaria.</p>
+<p>Para entidades, igual que en el capítulo 2: superclave, candidata y primaria.</p>
 <p>Para una relación binaria, la clave primaria depende de la cardinalidad:</p>
 <div class="tabla"><table>
 <thead>

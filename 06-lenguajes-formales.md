@@ -11,7 +11,7 @@
 | Cálculo de tuplas | Declarativo | Filas enteras | SQL |
 | Cálculo de dominios | Declarativo | Valores sueltos | QBE |
 
-Datos de ejemplo: los del [tema 3](03-introduccion-sql.md). Abreviaré `veterinario(id_vet, nombre, area, sueldo)`, `mascota(id_mascota, nombre_m, especie, peso, id_dueno)`, `dueno(id_dueno, nombre, ciudad)` y `cita(id_mascota, fecha, hora, id_vet, motivo, precio)`.
+Datos de ejemplo: los del [capítulo 3](03-introduccion-sql.md). Abreviaré `veterinario(id_vet, nombre, area, sueldo)`, `mascota(id_mascota, nombre_m, especie, peso, id_dueno)`, `dueno(id_dueno, nombre, ciudad)` y `cita(id_mascota, fecha, hora, id_vet, motivo, precio)`.
 
 ## 6.1 Álgebra relacional (p. 116)
 

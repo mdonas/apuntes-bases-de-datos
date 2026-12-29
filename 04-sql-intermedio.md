@@ -5,7 +5,7 @@
 
 **La idea en una frase:** aquí SQL deja de ser solo consultar; aprendes a no perder filas al unir tablas, a crear tablas «virtuales», a proteger la coherencia de los datos y a decidir quién puede tocarlos.
 
-Datos de ejemplo: los de [clinica.sql](clinica.sql), descritos en el [tema 3](03-introduccion-sql.md). SQLite no admite `grant`, los roles, los asertos ni `with check option`, así que esos ejemplos no están ejecutados. Recuerda dos detalles: **Sara no tiene mascotas** y **Lola no tiene citas**.
+Datos de ejemplo: los de [clinica.sql](clinica.sql), descritos en el [capítulo 3](03-introduccion-sql.md). SQLite no admite `grant`, los roles, los asertos ni `with check option`, así que esos ejemplos no están ejecutados. Recuerda dos detalles: **Sara no tiene mascotas** y **Lola no tiene citas**.
 
 ## 4.1 Reuniones (p. 70)
 
@@ -224,7 +224,7 @@ create assertion max_citas check (
 
 Como SQL no tiene «para todo», se escribe «no existe ninguno que lo incumpla».
 
-**En la práctica casi ningún sistema los admite**, porque habría que comprobarlos en cada cambio. Se sustituyen por disparadores (tema 5).
+**En la práctica casi ningún sistema los admite**, porque habría que comprobarlos en cada cambio. Se sustituyen por disparadores (capítulo 5).
 
 ## 4.5 Tipos y esquemas (p. 80)
 

@@ -5,7 +5,7 @@
 
 **La idea en una frase:** todo se guarda en tablas, las claves identifican y conectan las filas, y consultar consiste en transformar unas tablas en otras.
 
-Sigo con la **clínica veterinaria** del tema 1:
+Sigo con la **clínica veterinaria** del capítulo 1:
 
 **dueno**
 
@@ -154,14 +154,14 @@ Dibujan las tablas y sus conexiones:
 +--------------+          * clave primaria
 ```
 
-No muestran otras restricciones de integridad referencial. Tampoco son diagramas E-R, que se ven en el tema 7.
+No muestran otras restricciones de integridad referencial. Tampoco son diagramas E-R, que se ven en el capítulo 7.
 
 ## 2.5 Lenguajes de consulta (p. 42)
 
 - **Procedimentales:** indicas los pasos. Ejemplo: **álgebra relacional**.
 - **No procedimentales:** describes el resultado. Ejemplos: **cálculo relacional de tuplas** y **de dominios**.
 
-Son lenguajes «puros»: teóricos y concisos. Los comerciales, como SQL, mezclan ambos enfoques y añaden comodidades. Se detallan en el tema 6.
+Son lenguajes «puros»: teóricos y concisos. Los comerciales, como SQL, mezclan ambos enfoques y añaden comodidades. Se detallan en el capítulo 6.
 
 ## 2.6 Operaciones relacionales (p. 42)
 

@@ -85,7 +85,7 @@ La cardinalidad fija el **máximo** y la participación, el **mínimo**.
 
 ### Claves
 
-Para entidades, igual que en el tema 2: superclave, candidata y primaria.
+Para entidades, igual que en el capítulo 2: superclave, candidata y primaria.
 
 Para una relación binaria, la clave primaria depende de la cardinalidad:
 
