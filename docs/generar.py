@@ -13,7 +13,8 @@ def slug(t):
     t = unicodedata.normalize('NFD', re.sub(r'<[^>]+>', '', t)).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 
-archivos = sorted((RAIZ / 'temario-uned').glob('tema-*.md')) + sorted(RAIZ.glob('0*.md'))
+GUIA = 'guia-lo-que-mas-cae'
+archivos = [RAIZ / 'examenes' / f'{GUIA}.md'] + sorted((RAIZ / 'temario-uned').glob('tema-*.md')) + sorted(RAIZ.glob('0*.md'))
 ids = {f.name: f.stem for f in archivos}
 secciones = {}  # títulos de cada página, para enlazar las preguntas de examen
 menu, pags = {'Temario del curso': [], 'Capítulos 1 a 7 (repaso)': []}, []
@@ -36,7 +37,7 @@ for i, f in enumerate(archivos):
     secciones[pid] = [(h, t) for _, h, t in toc]
     titulo = re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', cuerpo, re.S).group(1))
     grupo = 'Temario del curso' if f.parent.name == 'temario-uned' else 'Capítulos 1 a 7 (repaso)'
-    menu[grupo].append((pid, titulo))
+    if pid != GUIA: menu[grupo].append((pid, titulo))
     ind = ''.join(f'<a class="n{n}" href="#{h}">{t}</a>' for n, h, t in toc)
     nav = ''
     if i: nav += f'<a href="#{ids[archivos[i-1].name]}">← Anterior</a>'
@@ -66,10 +67,28 @@ pags.insert(0, f"""<article id="examenes" data-t="Exámenes"><h1>Exámenes</h1><
 <details><summary>Qué cae en cada examen</summary><div class="tabla"><table><tr><th>Preguntas por tema</th>{cab_t}<th>Total</th></tr>{filas}</table></div>
 <p>{sum(v > 1 for v in veces.values())} de las {len(preg)} preguntas han salido en más de una convocatoria.</p></details></article>""")
 
+# ---------- Guía: {{practica tema:apartado|...}} pone datos y botón; {{resumen}}, la tabla ----------
+total = sum(len(e['preguntas']) for e in exs); bloques = []
+def practica(m):
+    cab, claves = m.group(1), [tuple(c.split(':', 1)) for c in html.unescape(m.group(4)).split('|')]
+    grupos = [[k for k, p in preg.items() if (str(p['tema']), p['apunte']) == c] for c in claves]
+    if not all(grupos): raise SystemExit(f'Guía, «{m.group(3)}»: hay un apartado sin preguntas en {claves}')
+    q = [k for g in grupos for k in g]; n = sum(veces[k] for k in q); en = sum(bool(set(q) & set(e['preguntas'])) for e in exs)
+    bloques.append((m.group(2), m.group(3), claves[0][0], n, en))
+    rep = ' · '.join(f'<a href="#{preg[g[0]]["enlace"]}">{re.sub(r" [(]p[.].*", "", next(t for h, t in secciones[preg[g[0]]["enlace"].split("--")[0]] if h == preg[g[0]]["enlace"]))}</a>' for g in grupos)
+    btn = f'Practicar 10 de sus {len(q)} preguntas' if len(q) > 10 else f'Practicar sus {len(q)} preguntas'
+    return f'{cab}<p><small>Ha salido {n} veces, en {en} de {len(exs)} exámenes. Apuntes del tema {claves[0][0]}: {rep}</small></p><p><button class="pri" data-prac="{" ".join(q)}" data-n="{html.escape(m.group(3))}">{btn}</button></p>'
+g = next(i for i, p in enumerate(pags) if p.startswith(f'<article id="{GUIA}"'))
+t = re.sub(r'(<h2 id="([^"]+)">(.*?)</h2>\s*)<p>\{\{practica (.*?)\}\}</p>', practica, pags[g])
+suma = sum(b[3] for b in bloques)
+t = t.replace('<p>{{resumen}}</p>', f'<p>Estos {len(bloques)} tipos reúnen <b>{suma} de las {total} preguntas</b> de los {len(exs)} exámenes ({100 * suma / total:.0f} %).</p><div class="tabla"><table><tr><th>Tipo de pregunta</th><th>Tema</th><th>Preguntas</th><th>Exámenes</th></tr>' + ''.join(f'<tr><td><a href="#{h}">{n}</a></td><td>{te}</td><td>{c}</td><td>{en} de {len(exs)}</td></tr>' for h, n, te, c, en in bloques) + '</table></div>')
+if '{{' in t: raise SystemExit('Guía: queda alguna marca {{ }} sin sustituir')
+pags[g] = t
+
 def enlaces(l): return ''.join(f'<a href="#{p}">{t}</a>' for p, t in l)
 (g1, l1), (g2, l2) = menu.items()
 # El segundo grupo va plegado; se abre solo al visitar una de sus páginas
-lista = f'<a class="exa" href="#examenes">Exámenes</a><h2>{g1}</h2>{enlaces(l1)}<details><summary>{g2}</summary>{enlaces(l2)}</details>'
+lista = f'<a class="exa" href="#examenes">Exámenes</a><a href="#{GUIA}">Lo que más cae</a><h2>{g1}</h2>{enlaces(l1)}<details><summary>{g2}</summary>{enlaces(l2)}</details>'
 plantilla = (Path(__file__).parent / 'plantilla.html').read_text(encoding='utf8')
 (Path(__file__).parent / 'index.html').write_text(plantilla.replace('@@EXAMENES@@', 'const BANCO=' + json.dumps(banco, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n' + (Path(__file__).parent / 'examenes.js').read_text(encoding='utf8')).replace('@@MENU@@', lista).replace('@@PAGINAS@@', '\n'.join(pags)), encoding='utf8')
 (Path(__file__).parent / 'clinica.sql').write_bytes((RAIZ / 'clinica.sql').read_bytes())  # enlazado desde los apuntes

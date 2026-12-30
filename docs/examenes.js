@@ -53,6 +53,11 @@ X.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.a)A[d.a](b);else if(d.x!=null)empieza([...B.examenes[d.x].preguntas],B.examenes[d.x].nombre,false);
  else if(d.i!=null){S.i=+d.i;guarda();pinta(true)}
  else if(d.k!=null&&S&&!S.fin){S.r[S.ids[S.i]]=+d.k;guarda();pinta();const o=X.querySelector(`[data-k="${d.k}"]`);o.disabled||o.focus({preventScroll:true})}};
+// Botones «Practicar» de la guía. Si hay un examen a medias, pide confirmación antes de descartarlo
+document.addEventListener('click',e=>{const b=e.target.closest('[data-prac]');if(!b)return;
+ if(S&&!S.fin&&Object.keys(S.r).length&&!b.dataset.ok){b.dataset.ok=1;b.dataset.t=b.textContent;b.textContent='Tienes un examen a medias. Pulsa otra vez para descartarlo y practicar';return}
+ if(b.dataset.ok){b.textContent=b.dataset.t;delete b.dataset.ok}
+ addEventListener('hashchange',()=>empieza(baraja(b.dataset.prac.split(' ')).slice(0,10),b.dataset.n,true),{once:true});location.hash='#examenes'});
 setInterval(()=>{if(S&&!S.fin&&!S.fuera&&visible()){S.seg++;const r=$('#ex-s');if(r)r.textContent=reloj(S.seg);if(S.seg%5==0)guarda()}},1000);
 if(S)S.fuera=true;pinta();
 })();
